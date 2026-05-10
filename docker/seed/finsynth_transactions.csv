@@ -1,0 +1,1094 @@
+id,date,from_account_id,to_account_id,amount,category,description,is_recurring
+7624e641-393f-4e92-a88d-341797cbf630,2023-01-01,acc_cc,acc_external,1400.0,rent,Monthly rent,True
+34289fc3-a002-4b5b-a845-a7639f83df62,2023-01-01,acc_cc,acc_external,133.56,groceries,Grocery shopping,True
+4bb17ec1-caf5-40d2-a234-e0de1a649347,2023-01-01,acc_cc,acc_external,4.4,coffee,Coffee & snack,False
+e88bee5e-fbe6-4dd5-8940-00fd8c839ea9,2023-01-02,acc_cc,acc_external,48.18,dining,Brunch,False
+1eec7870-5be9-4896-963c-63f5ff411f28,2023-01-03,acc_cc,acc_external,119.46,utilities,Electricity bill,True
+b06b6365-1d92-43cf-85bc-8e8ccf354dac,2023-01-03,acc_cc,acc_external,5.37,coffee,Coffee shop,False
+14c804b3-8975-431f-98a8-cfaa47d76442,2023-01-03,acc_cc,acc_external,11.43,transport,Rideshare,False
+e608c21b-c844-452b-9d5c-fa4634e8e235,2023-01-04,acc_cc,acc_external,12.34,transport,Transit pass top-up,False
+39975946-655c-4087-9254-eb50e1d1ea88,2023-01-04,acc_cc,acc_external,8.75,coffee,Café,False
+191d2c08-036a-4d9f-a952-0bcf0c0e3a5d,2023-01-05,acc_cc,acc_external,75.02,internet,Internet service,True
+ed537dc5-097e-42d3-bd3d-10e5927cc387,2023-01-06,acc_cc,acc_external,21.22,dining,Fast food,False
+12421da5-5526-4071-8a61-f31fb8c35209,2023-01-06,acc_cc,acc_external,8.38,coffee,Coffee shop,False
+fae90371-f7af-4ef7-849e-b908e0fa6c52,2023-01-07,acc_cc,acc_external,55.03,phone,Mobile phone plan,True
+bacc04ed-8476-41cd-917d-c22578ac16f2,2023-01-07,acc_cc,acc_external,35.2,dining,Fast food,False
+a6f04bf5-decd-4758-ad2c-2296308b30c6,2023-01-08,acc_cc,acc_external,122.3,groceries,Grocery shopping,True
+66a31d78-cce3-4ef2-9133-80693e676dea,2023-01-10,acc_cc,acc_external,2.94,entertainment,Event tickets,False
+0196ddc9-7703-4131-95c5-7f1a22620161,2023-01-10,acc_cc,acc_external,5.15,coffee,Coffee & snack,False
+9d54878a-59a7-4ca3-9f78-e772c22b2464,2023-01-10,acc_cc,acc_external,17.18,dining,Restaurant dinner,False
+bd299581-05bf-448a-ae99-672fcae10d04,2023-01-10,acc_cc,acc_external,131.02,insurance,Home / tenant insurance,True
+2f6489f0-6537-4712-afbc-ffdc6f63f8fb,2023-01-11,acc_cc,acc_external,5.38,coffee,Café,False
+12e61825-e403-4fa2-adc3-679ef9688084,2023-01-11,acc_cc,acc_external,122.74,clothing,Online fashion,False
+1d6f225a-c851-45c8-ac2f-d766319034c5,2023-01-12,acc_cc,acc_external,45.28,subscriptions,Streaming & software,True
+57daea68-a5e8-4132-9cad-7950985adb10,2023-01-12,acc_cc,acc_external,27.54,dining,Fast food,False
+dad9a86f-ea78-451e-aa68-e151944aa4d3,2023-01-12,acc_cc,acc_external,5.55,coffee,Coffee shop,False
+a563ea89-3b54-4792-8347-50adab0c69f4,2023-01-13,acc_cc,acc_external,16.63,dining,Fast food,False
+5dc038d2-376c-4018-9fa8-211854bb29e0,2023-01-14,acc_cc,acc_external,20.3,transport,Parking,False
+d171933a-94d3-404f-a85f-0c9458c47cf1,2023-01-15,acc_income,acc_checking,4500.0,salary,Monthly salary deposit,True
+85671c71-f48b-42f5-a224-5996fef3291a,2023-01-15,acc_cc,acc_external,50.06,gym,Gym membership,True
+9ede0d86-b426-4eae-b080-581db175af44,2023-01-15,acc_cc,acc_external,126.19,groceries,Grocery shopping,True
+c6b8f739-7f87-4117-82b9-768d4ad8a986,2023-01-15,acc_cc,acc_external,40.11,dining,Restaurant dinner,False
+39895398-dc60-4194-bedb-a23ae86ec014,2023-01-15,acc_cc,acc_external,8.3,coffee,Coffee shop,False
+813b3be0-e186-4294-ba8f-3b28ce654839,2023-01-15,acc_cc,acc_external,11.78,transport,Parking,False
+216b0ca3-476d-4df9-8297-17b2640c31b7,2023-01-19,acc_cc,acc_external,4.66,coffee,Coffee & snack,False
+e724d226-5733-400b-a537-88637d54f5e7,2023-01-20,acc_checking,acc_savings,540.0,savings_deposit,Monthly savings transfer,True
+fa52aef7-9bc6-47ab-90d2-13ce3acd53e8,2023-01-20,acc_cc,acc_external,31.05,dining,Restaurant dinner,False
+06e94157-7dd8-4686-8c31-7a6c8d043bb9,2023-01-20,acc_cc,acc_external,7.96,coffee,Coffee shop,False
+267e6910-c924-47bd-b6ea-e5e8023bf89c,2023-01-21,acc_cc,acc_external,6.46,transport,Transit pass top-up,False
+c3860ce9-481b-491d-8d32-250fa165b214,2023-01-22,acc_cc,acc_external,123.41,groceries,Grocery shopping,True
+ce5b084f-73f0-4472-88bb-72fd4c3c8ef8,2023-01-22,acc_cc,acc_external,31.27,dining,Fast food,False
+6ed457a9-986e-4b6d-b437-d04fafbe011d,2023-01-23,acc_cc,acc_external,6.89,coffee,Coffee shop,False
+282a67ea-d246-4e93-afef-0451d963c0de,2023-01-24,acc_cc,acc_external,9.0,coffee,Coffee & snack,False
+2d00b90d-4c4a-4ada-9156-083f39c3918b,2023-01-24,acc_cc,acc_external,15.97,transport,Rideshare,False
+df6f2f3b-0e2b-4976-871e-cb623c8b3553,2023-01-28,acc_checking,acc_cc,2933.46,credit_card_payment,Credit card payment,True
+f9e28482-accf-4f9f-a8fe-7f103c5658aa,2023-01-29,acc_cc,acc_external,59.2,dining,Fast food,False
+36261884-66b4-4136-936a-a5631713c305,2023-01-29,acc_cc,acc_external,18.63,transport,Parking,False
+a1cbfea2-b1cb-47a3-a9b8-f8894448fd62,2023-01-30,acc_cc,acc_external,12.75,transport,Parking,False
+79604482-2eb0-4e76-9b44-3758f9162207,2023-01-30,acc_cc,acc_external,29.5,personal_care,Pharmacy,False
+cc2204e4-fedb-4c2b-bd85-364daab7f981,2023-01-31,acc_cc,acc_external,5.12,dining,Restaurant dinner,False
+4a37c16a-2e75-4929-be2d-f01f1b451604,2023-01-31,acc_cc,acc_external,1.0,transport,Transit pass top-up,False
+3e006437-1359-4cdf-9719-8f89f6142f50,2023-02-01,acc_cc,acc_external,122.15,groceries,Grocery shopping,True
+ddda9b43-5eaf-4993-9c0f-f593efb354d8,2023-02-01,acc_cc,acc_external,38.13,personal_care,Pharmacy,False
+fa91cae8-ad28-4d3a-b632-29025d733c68,2023-02-01,acc_cc,acc_external,9.42,entertainment,Event tickets,False
+5feeaf1d-e3b7-4997-acf3-bbbb0a0fe6f6,2023-02-01,acc_cc,acc_external,1404.58,rent,Monthly rent,True
+379a52c5-4d36-4807-8c08-a7561800b915,2023-02-01,acc_cc,acc_external,12.82,dining,Restaurant dinner,False
+5326b57a-7cbb-42be-8c00-5e5cd7888063,2023-02-01,acc_cc,acc_external,6.3,coffee,Coffee shop,False
+ba86ab76-f0f9-4d74-a6d6-c5972812bed2,2023-02-02,acc_cc,acc_external,18.7,transport,Parking,False
+b1b2921a-04c2-42be-a4f2-37f945b56f35,2023-02-03,acc_cc,acc_external,119.39,utilities,Electricity bill,True
+3ee02098-09e8-4118-9bdb-991aa1952a66,2023-02-03,acc_cc,acc_external,37.5,dining,Restaurant dinner,False
+a655098c-eaec-4dff-9923-8c1f4ab2cabe,2023-02-05,acc_cc,acc_external,75.21,internet,Internet service,True
+419c6156-9922-4786-b4a5-2d569060234b,2023-02-06,acc_cc,acc_external,6.45,coffee,Coffee shop,False
+6c1080e7-8800-4d22-b4ff-5f6b49941f0a,2023-02-07,acc_cc,acc_external,55.16,phone,Mobile phone plan,True
+b3f98a22-bfa8-4ad6-91ea-7282d6797f90,2023-02-07,acc_cc,acc_external,1.0,dining,Lunch out,False
+7ab9796c-dc68-4d7d-b843-ef199a30b9f7,2023-02-08,acc_cc,acc_external,123.83,groceries,Grocery shopping,True
+68898c85-8774-4b11-80b2-16b3ea8fb7df,2023-02-09,acc_cc,acc_external,20.95,dining,Fast food,False
+69c9f675-524c-479b-b99c-50c1bd8cb115,2023-02-09,acc_cc,acc_external,4.2,transport,Transit pass top-up,False
+f438512b-4a68-4db6-9136-c5b285b6ed78,2023-02-10,acc_cc,acc_external,130.0,insurance,Home / tenant insurance,True
+a19f0127-37ba-463b-9936-4f5730bee272,2023-02-10,acc_cc,acc_external,19.94,dining,Takeout,False
+d5ea763b-8396-443d-8cdb-9b7fc017eb84,2023-02-11,acc_cc,acc_external,11.72,transport,Parking,False
+dccf672a-1035-4a32-a57d-5110e4e97615,2023-02-12,acc_cc,acc_external,45.03,subscriptions,Streaming & software,True
+1aba0451-a6f9-457a-b55b-46b8b1f8b2bf,2023-02-13,acc_cc,acc_external,65.18,dining,Fast food,False
+35598857-5140-4469-8e09-6162459e3f76,2023-02-15,acc_income,acc_checking,4500.0,salary,Monthly salary deposit,True
+a7438c6a-06b0-4a66-b352-4b9fbd76fc36,2023-02-15,acc_cc,acc_external,50.18,gym,Gym membership,True
+d809447d-befc-4ad4-b792-032678b2997e,2023-02-15,acc_cc,acc_external,135.87,groceries,Grocery shopping,True
+420cdefd-5c0e-407c-8150-7b5ac1916a4c,2023-02-15,acc_cc,acc_external,4.95,coffee,Coffee & snack,False
+64c1aa9d-3537-4c25-9e40-9df6d3b36ebe,2023-02-16,acc_cc,acc_external,9.4,transport,Parking,False
+5465c1be-e5b8-4df1-a578-a4e3621c493b,2023-02-17,acc_cc,acc_external,15.01,transport,Parking,False
+43a87f92-2b4b-49bd-bb73-0d6618df3b2d,2023-02-20,acc_cc,acc_external,4.38,coffee,Café,False
+0b0d0b2b-ddf4-4021-b269-cefb91436e80,2023-02-20,acc_checking,acc_savings,540.0,savings_deposit,Monthly savings transfer,True
+bc206667-3e45-473e-935f-a0510986d44b,2023-02-22,acc_cc,acc_external,107.64,groceries,Grocery shopping,True
+3a891014-d861-4962-99b4-8740e393c330,2023-02-22,acc_cc,acc_external,23.36,dining,Restaurant dinner,False
+2abf799b-1723-4082-a320-34d91c9c644d,2023-02-22,acc_cc,acc_external,5.19,coffee,Coffee shop,False
+bd77bb59-7671-41be-83cc-95ea1428e37c,2023-02-22,acc_cc,acc_external,9.58,entertainment,Event tickets,False
+5b8f8844-33d8-4107-9fe0-fb3f4c81db4c,2023-02-23,acc_cc,acc_external,6.61,coffee,Coffee shop,False
+48bf9fab-46a3-4e00-804d-cb44b833ea6d,2023-02-23,acc_cc,acc_external,19.56,dining,Takeout,False
+658e4b45-048f-4115-9f54-267ae4dd3354,2023-02-24,acc_cc,acc_external,6.46,transport,Rideshare,False
+3e8df48a-6e1c-4e87-bfc3-a15bba114674,2023-02-24,acc_cc,acc_external,37.35,personal_care,Haircut,False
+66fa4a91-f52b-416c-9000-700d412fa869,2023-02-25,acc_cc,acc_external,117.75,clothing,Shoes,False
+ed7e3e3b-4a93-4e02-99df-2f2c9e87b462,2023-02-27,acc_cc,acc_external,26.78,dining,Brunch,False
+6bb2cf26-7077-4cdd-8a34-fc27cb3d31c7,2023-02-28,acc_cc,acc_external,33.96,dining,Brunch,False
+3291ef1a-e282-4a9e-8ef7-ee317aabd098,2023-02-28,acc_checking,acc_cc,3067.89,credit_card_payment,Credit card payment,True
+7c92b159-0e48-480f-921a-7ef8ef58b224,2023-03-01,acc_cc,acc_external,1409.18,rent,Monthly rent,True
+633aaddb-2da5-4b4c-97b6-de7fa1a17b5c,2023-03-01,acc_cc,acc_external,131.77,groceries,Grocery shopping,True
+529cfb4b-2c1a-4ce6-a696-134d927b85be,2023-03-01,acc_cc,acc_external,9.1,coffee,Coffee & snack,False
+b32d9ad1-c602-4158-a723-48c3f1e3acd8,2023-03-02,acc_cc,acc_external,26.46,dining,Takeout,False
+6854506f-c09b-453f-841d-36b50feff912,2023-03-03,acc_cc,acc_external,99.78,utilities,Electricity bill,True
+647de901-4173-4196-83b3-61d52bba58d8,2023-03-04,acc_cc,acc_external,19.33,transport,Rideshare,False
+c1d809e4-18fb-4892-a14c-3a95964cc355,2023-03-04,acc_cc,acc_external,157.01,clothing,Shoes,False
+7da0def2-bbc6-4de4-8121-072f79c57ab3,2023-03-05,acc_cc,acc_external,75.4,internet,Internet service,True
+8e15b76d-0765-4ff5-9eb4-c2d74c121e25,2023-03-06,acc_cc,acc_external,10.07,transport,Transit pass top-up,False
+4011b73b-1015-4b18-ad1b-1da0a1fee71c,2023-03-06,acc_cc,acc_external,9.93,entertainment,Concert,False
+c4274fbe-8545-40c9-96ad-20c4d23fae45,2023-03-06,acc_cc,acc_external,34.31,dining,Lunch out,False
+7ce1d83a-f3c1-441a-882f-f35e298f541a,2023-03-06,acc_cc,acc_external,8.71,coffee,Coffee & snack,False
+712fb3c6-8379-4712-9b88-13d26ecb460f,2023-03-07,acc_cc,acc_external,55.3,phone,Mobile phone plan,True
+5f3a1c2b-5156-4153-90db-bf29d9c8d232,2023-03-08,acc_cc,acc_external,127.26,groceries,Grocery shopping,True
+9472b5da-71e7-4c99-bccd-c86c49e3d4b4,2023-03-08,acc_cc,acc_external,35.77,dining,Lunch out,False
+15881be9-ac47-480c-b0a4-9c07ee6c2478,2023-03-09,acc_cc,acc_external,7.18,coffee,Coffee shop,False
+05f874ec-ab37-483f-b124-9faf737f5248,2023-03-10,acc_cc,acc_external,134.3,insurance,Home / tenant insurance,True
+c4bcb56a-b663-42ef-bee3-6da0d29fffa6,2023-03-10,acc_cc,acc_external,5.3,coffee,Coffee shop,False
+54f49350-e79e-42ab-964d-902a02f0d94c,2023-03-11,acc_cc,acc_external,11.69,transport,Parking,False
+52673375-d104-4fdd-95f2-bcddad8a0e6b,2023-03-11,acc_cc,acc_external,8.23,coffee,Coffee & snack,False
+56185af7-25ab-4171-9450-900686b884ac,2023-03-12,acc_cc,acc_external,45.96,subscriptions,Streaming & software,True
+f8152b4c-fd03-4c7b-9320-2b5cf5ed4267,2023-03-12,acc_cc,acc_external,14.55,transport,Transit pass top-up,False
+10bc9ed5-3abb-427d-8e08-f8dff7df33eb,2023-03-12,acc_cc,acc_external,45.82,entertainment,Movie tickets,False
+090082d9-ffee-480c-b0a8-07f1f3196488,2023-03-13,acc_cc,acc_external,14.62,dining,Brunch,False
+da685b32-5c29-419c-8861-aaa96f309afe,2023-03-13,acc_cc,acc_external,5.55,coffee,Café,False
+bc011638-8ea3-465a-bd06-3fce413da32d,2023-03-13,acc_cc,acc_external,10.71,transport,Rideshare,False
+19ae4f71-4503-4265-870d-1cba9517da0a,2023-03-14,acc_cc,acc_external,15.86,transport,Parking,False
+28802818-38b0-4be8-a105-65bb58d4545c,2023-03-15,acc_cc,acc_external,152.47,groceries,Grocery shopping,True
+c1fec4ca-c69d-470b-a93f-6d40a7b926b5,2023-03-15,acc_income,acc_checking,4500.0,salary,Monthly salary deposit,True
+c5c01da9-be11-4186-8e40-5cd499192b3d,2023-03-15,acc_cc,acc_external,50.3,gym,Gym membership,True
+3dc8f5a8-cb41-420e-9d8b-55239a3817c7,2023-03-16,acc_cc,acc_external,45.33,dining,Fast food,False
+a15fc6f8-83a8-4f5d-9155-90a761e73aa2,2023-03-16,acc_cc,acc_external,30.8,clothing,Shoes,False
+2b65f92c-d2b8-4fda-8cf5-5e4b7ef0b52d,2023-03-17,acc_cc,acc_external,15.27,transport,Transit pass top-up,False
+a3bbe156-860f-46c3-b421-0096f4e6f31b,2023-03-18,acc_cc,acc_external,27.25,dining,Brunch,False
+44a87668-0b05-45ba-a3cf-50e75d8dd7c1,2023-03-20,acc_cc,acc_external,9.84,transport,Parking,False
+0ea4e331-132b-46d0-924c-00d7caef76f0,2023-03-20,acc_cc,acc_external,24.08,personal_care,Pharmacy,False
+c14e3d99-343b-43aa-9cc6-c6f1347ed2c9,2023-03-20,acc_checking,acc_savings,540.0,savings_deposit,Monthly savings transfer,True
+f1edb962-3214-41f5-88da-e868f9a9dcc4,2023-03-21,acc_cc,acc_external,38.65,dining,Brunch,False
+d16794fa-5314-4abe-bbaa-6fc9f24a561e,2023-03-22,acc_cc,acc_external,116.98,groceries,Grocery shopping,True
+61284ad4-e51c-4193-a6e2-f7b0ec4c9903,2023-03-22,acc_cc,acc_external,31.06,dining,Lunch out,False
+670d4d35-c266-4f66-bdc2-1554c043336b,2023-03-23,acc_cc,acc_external,8.09,coffee,Café,False
+deeeccae-326b-4dad-ab68-68cd1bfa10e7,2023-03-24,acc_cc,acc_external,14.44,transport,Transit pass top-up,False
+579aa3da-260b-46bc-a9cd-a58c7c8633e0,2023-03-24,acc_cc,acc_external,36.43,dining,Fast food,False
+b6080794-eb42-4b2d-9d51-69eed2da2182,2023-03-24,acc_cc,acc_external,7.76,coffee,Coffee shop,False
+119136e3-da24-4c04-b2ef-a25e6419659b,2023-03-24,acc_cc,acc_external,36.19,personal_care,Haircut,False
+6d60373d-dc1e-4701-8f03-f1a97a095562,2023-03-25,acc_cc,acc_external,12.35,transport,Parking,False
+694bbbc6-bc34-4ce4-a2fe-190d3cfff8e1,2023-03-25,acc_cc,acc_external,6.72,coffee,Café,False
+4e7d296d-15fe-48e5-9a59-87408a059752,2023-03-26,acc_cc,acc_external,50.64,dining,Restaurant dinner,False
+7178920f-ab4f-4bec-beee-6c116067c961,2023-03-27,acc_cc,acc_external,4.01,coffee,Coffee & snack,False
+d7e6006c-2a5a-4bea-afa3-7d98c0c18177,2023-03-28,acc_savings,acc_external,800.07,home_improvement,Paint & supplies,False
+0bb5d20f-401b-48a1-a820-778ba442c2df,2023-03-28,acc_checking,acc_cc,3247.81,credit_card_payment,Credit card payment,True
+d24cd9c0-fe17-4e16-a2b6-2fec1673ff6e,2023-03-29,acc_cc,acc_external,33.12,dining,Fast food,False
+b9d323b9-6563-46c3-a33f-5a216097446c,2023-03-29,acc_cc,acc_external,54.4,entertainment,Concert,False
+6b4656a6-f9d3-4c6d-8952-f54caf99d87d,2023-03-30,acc_cc,acc_external,25.43,dining,Lunch out,False
+d9c40d32-feca-4c28-9627-e8da625c0f7d,2023-03-30,acc_cc,acc_external,5.62,coffee,Coffee shop,False
+ade0e1a0-e443-4e45-9d31-61204e3c375e,2023-03-31,acc_cc,acc_external,55.28,dining,Restaurant dinner,False
+88fdf27b-bd87-400d-a8cb-7f85b5ce15f2,2023-03-31,acc_cc,acc_external,48.21,personal_care,Haircut,False
+3ba6513e-e955-4e7c-9d88-95181f5d7e62,2023-04-01,acc_cc,acc_external,1413.79,rent,Monthly rent,True
+38b8e3de-cc66-4fe6-8229-72ef05bf394f,2023-04-01,acc_cc,acc_external,132.91,groceries,Grocery shopping,True
+c4d4da13-62d8-4cad-a3b7-d61a5702ea12,2023-04-01,acc_cc,acc_external,15.07,transport,Transit pass top-up,False
+19e74545-0b82-4f6b-82af-c0e49ae7aebb,2023-04-03,acc_cc,acc_external,9.91,transport,Parking,False
+706e0aad-68c0-429a-962b-9a87ae0c8e4b,2023-04-03,acc_cc,acc_external,91.06,utilities,Electricity bill,True
+5f9a1011-d04a-425d-bddc-23e2885f38c3,2023-04-04,acc_cc,acc_external,5.84,coffee,Coffee & snack,False
+83a73037-7971-4dab-aa49-a5e3e230f1e9,2023-04-04,acc_cc,acc_external,43.23,entertainment,Movie tickets,False
+05d764f4-d5a6-47cd-9e59-39cec1c7643b,2023-04-05,acc_cc,acc_external,75.58,internet,Internet service,True
+e3ad6f0f-c64b-42e0-a317-4fffe93ab503,2023-04-05,acc_cc,acc_external,6.17,coffee,Coffee & snack,False
+996b6400-a426-4e26-8df0-81208ceea00d,2023-04-06,acc_cc,acc_external,44.56,dining,Lunch out,False
+e5864aac-6f3a-4000-893d-60c4b255c4f0,2023-04-07,acc_cc,acc_external,55.44,phone,Mobile phone plan,True
+b29a90d9-b43d-4787-940d-e422de5e4717,2023-04-07,acc_cc,acc_external,7.81,coffee,Café,False
+23014d18-c825-453d-b609-860473ea2669,2023-04-08,acc_cc,acc_external,130.81,groceries,Grocery shopping,True
+1afa6f81-7b03-4d1e-8ad8-35fe94fd6ffa,2023-04-08,acc_cc,acc_external,6.88,dining,Restaurant dinner,False
+e75178ca-1adc-4cdc-a3fb-e8ec284edca2,2023-04-10,acc_cc,acc_external,136.08,insurance,Home / tenant insurance,True
+00f37b42-557b-481f-96a8-721a0c2062f5,2023-04-10,acc_cc,acc_external,29.6,dining,Restaurant dinner,False
+e98bf1ab-3cb1-429f-bde9-8beacde92a92,2023-04-12,acc_cc,acc_external,47.6,subscriptions,Streaming & software,True
+ebd5ec32-b160-4e17-a745-b51c25b02663,2023-04-13,acc_cc,acc_external,6.69,coffee,Coffee & snack,False
+7e45127d-bd52-4e42-b74a-f3bd58b1e200,2023-04-13,acc_cc,acc_external,37.25,personal_care,Personal care products,False
+715340bb-a283-4285-a4fb-2c4f5a2b9308,2023-04-13,acc_cc,acc_external,6.99,dining,Takeout,False
+e87f3029-4d79-4b54-8ae8-a1c69d8d771e,2023-04-15,acc_cc,acc_external,50.43,gym,Gym membership,True
+e665a9e0-96bc-475c-9c0e-576df333e119,2023-04-15,acc_cc,acc_external,136.37,groceries,Grocery shopping,True
+422efb9e-95a5-490d-8383-a9de34ccb8bc,2023-04-15,acc_income,acc_checking,4500.0,salary,Monthly salary deposit,True
+22a64508-094b-427f-b5ab-ceb7dec8806c,2023-04-19,acc_cc,acc_external,35.11,dining,Restaurant dinner,False
+60d9e664-31a8-4260-ac9d-d7af7ff64b1d,2023-04-20,acc_cc,acc_external,8.83,coffee,Coffee & snack,False
+36a123d5-d6bb-4348-b59b-5fbc2a493ba8,2023-04-20,acc_cc,acc_external,13.12,transport,Rideshare,False
+2145aa49-026b-43df-a2b2-aead687f41c4,2023-04-20,acc_checking,acc_savings,540.0,savings_deposit,Monthly savings transfer,True
+bf5d9952-04a3-488c-89ab-55231dcfeed0,2023-04-21,acc_cc,acc_external,18.96,transport,Transit pass top-up,False
+100eb9f6-f33b-4ee3-abc1-fe5ba097707b,2023-04-22,acc_cc,acc_external,111.22,groceries,Grocery shopping,True
+e22d3641-80c6-48f6-9a47-3ce6befa099b,2023-04-23,acc_cc,acc_external,32.74,dining,Restaurant dinner,False
+e9961155-8212-4ba0-b3b0-7fe1e682f26f,2023-04-25,acc_cc,acc_external,26.52,dining,Brunch,False
+4f997ca9-70a2-4f99-812b-66f201afd01a,2023-04-26,acc_cc,acc_external,15.94,transport,Rideshare,False
+ec5faf3f-d609-4670-8614-6cbb5a9b392e,2023-04-27,acc_cc,acc_external,9.47,coffee,Coffee & snack,False
+dc1d6c4a-e21e-436b-9339-e7ee3d24c8a4,2023-04-28,acc_checking,acc_cc,2984.04,credit_card_payment,Credit card payment,True
+cde0df29-6a85-4e47-9cf2-df51f298e5fd,2023-04-29,acc_cc,acc_external,55.91,dining,Lunch out,False
+6a9d0f2a-a772-4313-b13d-b7514e09cac4,2023-04-29,acc_cc,acc_external,7.46,coffee,Coffee shop,False
+ea5f08bc-f03c-4e30-9d16-a8df55aaf413,2023-04-30,acc_cc,acc_external,44.09,dining,Fast food,False
+f6f071b5-f14f-4b0c-9316-e78bd1af6b90,2023-05-01,acc_cc,acc_external,130.97,groceries,Grocery shopping,True
+3cbf18bb-fa57-4233-beb5-f6de5291b1e0,2023-05-01,acc_cc,acc_external,1418.42,rent,Monthly rent,True
+49c59113-dcde-40af-9318-b15a72ea8b37,2023-05-03,acc_cc,acc_external,105.97,utilities,Electricity bill,True
+5d451f4a-51a8-41f1-b1b8-066375a0baac,2023-05-05,acc_cc,acc_external,75.77,internet,Internet service,True
+1dd4de3d-d73f-4c0b-b6a8-54290b63b98c,2023-05-05,acc_cc,acc_external,8.37,coffee,Coffee & snack,False
+ebfab48c-0596-40bb-bb53-1e50d53fbc4a,2023-05-05,acc_cc,acc_external,11.52,transport,Parking,False
+fd2ace31-d264-414b-b22c-ec5085643a76,2023-05-05,acc_cc,acc_external,1.43,entertainment,Event tickets,False
+8f8b89ad-573b-4d80-af26-6bcbabc86e29,2023-05-06,acc_cc,acc_external,18.27,dining,Fast food,False
+41f3bcc1-0d5b-4a21-8168-4d2a08505147,2023-05-07,acc_cc,acc_external,55.57,phone,Mobile phone plan,True
+3df77a73-2de9-4052-9d06-ff349d12a4f0,2023-05-07,acc_cc,acc_external,5.03,coffee,Coffee shop,False
+9f2fe88c-09cc-4543-91dd-a9bf34be14f3,2023-05-08,acc_cc,acc_external,118.54,groceries,Grocery shopping,True
+0b123f27-dcb9-4654-9ac6-888a02cd62c8,2023-05-09,acc_cc,acc_external,10.06,coffee,Coffee & snack,False
+d97eeab1-a6fa-4a89-9ab5-46d55daab93e,2023-05-10,acc_cc,acc_external,129.66,insurance,Home / tenant insurance,True
+3327497d-4308-434e-9caf-040580716593,2023-05-10,acc_cc,acc_external,8.35,coffee,Coffee shop,False
+8be3659f-24cd-4555-8353-7ddf529a06fc,2023-05-12,acc_cc,acc_external,45.87,subscriptions,Streaming & software,True
+56ef8ac5-a204-4c73-899c-3676bae47e2b,2023-05-12,acc_cc,acc_external,12.74,transport,Rideshare,False
+a1f88375-78d9-451a-a2c7-3d7a7656d51f,2023-05-13,acc_cc,acc_external,10.59,transport,Parking,False
+4c78f8dd-2105-47c0-91ad-ceca94ce608f,2023-05-13,acc_cc,acc_external,39.53,dining,Takeout,False
+9c95d9ce-8048-4c37-807d-d7921ec4ae9d,2023-05-15,acc_cc,acc_external,133.28,groceries,Grocery shopping,True
+de30ad18-00a1-4d75-96ad-4cec19d775a9,2023-05-15,acc_cc,acc_external,50.55,gym,Gym membership,True
+f184f0d5-00fa-44bf-a5e0-58e3e0a89d89,2023-05-15,acc_income,acc_checking,4500.0,salary,Monthly salary deposit,True
+c9189935-4c4b-4eaa-9d12-432572b65aa8,2023-05-16,acc_cc,acc_external,7.92,coffee,Coffee shop,False
+38a335f4-5eab-471d-be40-d61a03c53a62,2023-05-17,acc_cc,acc_external,107.65,clothing,Online fashion,False
+a31450af-df59-440b-adec-797331fdc334,2023-05-18,acc_cc,acc_external,14.2,dining,Takeout,False
+da819df9-ebf9-424d-a5b1-1db01514ad38,2023-05-18,acc_cc,acc_external,17.5,transport,Rideshare,False
+f6d1285b-89e0-4b81-8e25-4c8af3cbcafe,2023-05-18,acc_cc,acc_external,22.11,entertainment,Event tickets,False
+17d82895-85af-4139-8584-fc884b76c52f,2023-05-19,acc_cc,acc_external,10.74,coffee,Coffee & snack,False
+3fde5695-9378-4719-8b44-9f8f1abf342a,2023-05-19,acc_cc,acc_external,46.86,entertainment,Concert,False
+b1602743-7316-46ff-a3d2-a1184f74d31e,2023-05-19,acc_cc,acc_external,9.99,personal_care,Personal care products,False
+0214fb7c-5adf-48e4-9ed6-1c2eda957337,2023-05-20,acc_cc,acc_external,10.91,transport,Parking,False
+c663bd0e-5f96-4d91-a344-153b2fa20d3d,2023-05-20,acc_checking,acc_savings,540.0,savings_deposit,Monthly savings transfer,True
+d4b81997-5e4c-45df-9a0c-036469f946ff,2023-05-21,acc_cc,acc_external,7.38,coffee,Coffee shop,False
+ae47ae93-1dfa-4c33-9be8-8c940d3f70a8,2023-05-22,acc_cc,acc_external,125.17,groceries,Grocery shopping,True
+591468e5-238e-4476-868b-963eeb8cb12c,2023-05-22,acc_cc,acc_external,9.16,coffee,Coffee shop,False
+72527772-9fe3-4f96-83c7-6a01254d2062,2023-05-23,acc_cc,acc_external,10.33,coffee,Coffee & snack,False
+09ac7105-d345-474c-94ba-ad9be65b8fa6,2023-05-24,acc_cc,acc_external,22.52,transport,Parking,False
+24003566-0408-4d18-a86a-4a87828e375f,2023-05-25,acc_cc,acc_external,11.07,transport,Parking,False
+afec2abd-d39a-4aed-a230-f2e67f4f0f28,2023-05-25,acc_cc,acc_external,28.92,entertainment,Concert,False
+69ba61aa-62c9-43ed-a2d8-a4429b064070,2023-05-26,acc_cc,acc_external,7.52,coffee,Coffee shop,False
+28df70db-d3ca-430b-8f76-0521ee745355,2023-05-26,acc_cc,acc_external,14.79,transport,Transit pass top-up,False
+b6f7b38b-9e52-4fb7-bd83-f024ecee1823,2023-05-27,acc_cc,acc_external,17.23,transport,Rideshare,False
+9a1ef41d-b4c9-44a0-a8a5-8e07ec19b20d,2023-05-28,acc_cc,acc_external,14.1,dining,Restaurant dinner,False
+f8bd3a70-cd58-4871-8c7f-f25018b330e8,2023-05-28,acc_cc,acc_external,4.84,coffee,Coffee & snack,False
+5b81c573-09a8-4b7a-83e1-a683cf03263d,2023-05-28,acc_checking,acc_cc,3018.86,credit_card_payment,Credit card payment,True
+ebf42029-2fb1-444e-860d-d626675be477,2023-05-29,acc_cc,acc_external,44.26,dining,Restaurant dinner,False
+b60f30d5-1110-4be5-a078-e803ef03a7ce,2023-05-30,acc_cc,acc_external,45.44,dining,Fast food,False
+568e26f3-2f7d-43c5-9f80-f0b62bcc4ca1,2023-05-30,acc_cc,acc_external,7.32,coffee,Café,False
+ecb93991-88df-4ade-a922-e12834033178,2023-05-31,acc_cc,acc_external,7.29,coffee,Coffee shop,False
+81e87831-cc82-4f40-903b-2c38ce7d2a19,2023-05-31,acc_cc,acc_external,31.4,clothing,Online fashion,False
+4f7a67b7-cfad-4c6a-a220-a24c2c385aa1,2023-06-01,acc_cc,acc_external,102.48,clothing,Online fashion,False
+9c8ed024-8e0e-446c-a01c-989b950fabd6,2023-06-01,acc_cc,acc_external,17.24,transport,Transit pass top-up,False
+2201f457-9ad8-4072-9b4c-b3b02911d07b,2023-06-01,acc_cc,acc_external,3.94,entertainment,Concert,False
+9dda29ea-53f2-40ae-80be-9f9c3a691cff,2023-06-01,acc_cc,acc_external,1423.07,rent,Monthly rent,True
+878d9f12-b685-4f9a-8cd6-5132f721990c,2023-06-01,acc_cc,acc_external,125.14,groceries,Grocery shopping,True
+36599893-65dc-473f-9955-13299f772e83,2023-06-02,acc_cc,acc_external,7.91,coffee,Café,False
+1deb32a6-9145-41c7-ad74-ff4346c1f88c,2023-06-02,acc_cc,acc_external,13.11,transport,Transit pass top-up,False
+138c11bc-28f7-4cb5-b597-210c2b1f6f46,2023-06-03,acc_cc,acc_external,107.36,utilities,Electricity bill,True
+08b21cde-f373-48c4-b800-b5aa0f540892,2023-06-04,acc_cc,acc_external,13.38,transport,Parking,False
+32ecaf50-527a-467d-beff-34bdb686c9fa,2023-06-05,acc_cc,acc_external,75.95,internet,Internet service,True
+f3d57cb2-4bc3-47a8-b607-44cd94a363d1,2023-06-07,acc_cc,acc_external,55.71,phone,Mobile phone plan,True
+438f6a86-d79a-41dc-bc23-2561c1b87b7d,2023-06-07,acc_cc,acc_external,5.18,coffee,Café,False
+9236a6c8-07ad-4b78-8ff7-84f920b791b6,2023-06-08,acc_cc,acc_external,114.64,groceries,Grocery shopping,True
+5df1ec1e-9c23-42ae-bbd0-deb76ff7c86c,2023-06-08,acc_cc,acc_external,7.47,transport,Parking,False
+1331fdda-d4e2-4b0c-b39a-e6cd386162be,2023-06-10,acc_cc,acc_external,126.8,insurance,Home / tenant insurance,True
+a6bad356-243a-420a-8bae-3d2c79c1d23e,2023-06-11,acc_cc,acc_external,32.72,dining,Fast food,False
+0ac3be7b-231d-4c79-b6a1-11a3064fa052,2023-06-12,acc_cc,acc_external,46.71,subscriptions,Streaming & software,True
+36aec85c-4b8c-4e50-abd7-fb79f2a8be94,2023-06-13,acc_cc,acc_external,27.63,entertainment,Event tickets,False
+eafa3346-54e3-4706-baca-bbec5cb31cb1,2023-06-14,acc_cc,acc_external,10.76,transport,Transit pass top-up,False
+0156db55-d4c2-4e77-96fd-d10fab6915f0,2023-06-14,acc_cc,acc_external,34.88,dining,Takeout,False
+80fc8e76-4ada-40b7-9917-59869668008f,2023-06-15,acc_cc,acc_external,112.52,groceries,Grocery shopping,True
+cd354883-568a-4ab7-b375-760419e6a0de,2023-06-15,acc_income,acc_checking,4500.0,salary,Monthly salary deposit,True
+36aa6b3a-0c2f-4645-addb-f35f92d7dcfc,2023-06-15,acc_cc,acc_external,50.68,gym,Gym membership,True
+b31be643-df08-4bd4-a1af-f0ab8ce254ec,2023-06-16,acc_cc,acc_external,42.74,dining,Fast food,False
+a5b5bdf1-a63e-4920-8eea-6a3794cc50c9,2023-06-16,acc_cc,acc_external,8.33,coffee,Coffee shop,False
+7276e9b1-186a-41a2-92f7-8a5da4a88f50,2023-06-16,acc_cc,acc_external,8.76,entertainment,Video game,False
+711a302b-2e66-4e2d-ab8d-bd25ad72d767,2023-06-18,acc_cc,acc_external,53.77,dining,Fast food,False
+1e3771ed-caa1-4e86-bc35-9a608b800c68,2023-06-18,acc_cc,acc_external,25.54,transport,Transit pass top-up,False
+6adda8cc-0886-446b-b898-7ebe54c349b2,2023-06-18,acc_cc,acc_external,33.1,personal_care,Pharmacy,False
+d4e4991b-60f9-4676-8030-8e33dcdd5a6c,2023-06-19,acc_cc,acc_external,19.36,transport,Transit pass top-up,False
+53ad4d4d-0af2-44d4-b88b-89902c1e45f2,2023-06-19,acc_cc,acc_external,8.77,coffee,Coffee & snack,False
+1c781400-59af-4afc-ab48-5c1b54736dfb,2023-06-20,acc_cc,acc_external,1.03,transport,Parking,False
+29416c07-58da-40c3-adf8-3e20fee0c43d,2023-06-20,acc_checking,acc_savings,540.0,savings_deposit,Monthly savings transfer,True
+d334708d-69f6-47ac-a334-f04a77e4f436,2023-06-21,acc_cc,acc_external,9.23,coffee,Coffee shop,False
+f9801ba7-e45e-40a6-9d58-fa7670263fb7,2023-06-21,acc_cc,acc_external,52.91,personal_care,Haircut,False
+a787fcd4-ed96-4b81-b71e-07b5feabe3da,2023-06-22,acc_cc,acc_external,128.92,groceries,Grocery shopping,True
+9a9e48e6-a99e-45a5-be37-51a4cf03e1ef,2023-06-23,acc_cc,acc_external,16.39,transport,Rideshare,False
+4f7dd598-2e03-4b40-a820-cda0ddb52448,2023-06-23,acc_cc,acc_external,9.37,coffee,Coffee & snack,False
+06aa92d1-27ce-4a6a-b598-6b6cf0d37b5f,2023-06-25,acc_cc,acc_external,10.25,dining,Brunch,False
+2a332295-d5c5-4a40-8722-5cfca6d7e7c3,2023-06-26,acc_cc,acc_external,13.84,transport,Rideshare,False
+748315cb-8b05-49ba-befd-3997e7115b83,2023-06-28,acc_checking,acc_cc,3097.31,credit_card_payment,Credit card payment,True
+61a15689-960e-41bd-add5-e1df180aec5a,2023-06-28,acc_cc,acc_external,4.01,coffee,Coffee shop,False
+df5244c7-433f-4d51-bb02-d7db4feb54c0,2023-07-01,acc_cc,acc_external,1427.73,rent,Monthly rent,True
+3a58f016-0c10-45bd-97e8-7be8291fd325,2023-07-01,acc_cc,acc_external,112.7,groceries,Grocery shopping,True
+5571b2bf-ff12-4ce3-809e-3429d259f633,2023-07-02,acc_cc,acc_external,63.18,dining,Takeout,False
+bff80a7a-4eaa-40c6-bac3-1b3a3be1b616,2023-07-02,acc_cc,acc_external,23.63,entertainment,Concert,False
+105863d2-0328-4598-b8a5-c589231ddc75,2023-07-03,acc_cc,acc_external,107.34,utilities,Electricity bill,True
+eba9118b-b06f-4b5d-aed6-2769e179e280,2023-07-04,acc_cc,acc_external,66.59,personal_care,Pharmacy,False
+6571b99a-6b13-47d3-a1bd-f5b3ee61dd74,2023-07-05,acc_cc,acc_external,76.14,internet,Internet service,True
+8147f4ad-5693-40f0-8f6b-c9a1ae3f9535,2023-07-06,acc_cc,acc_external,9.44,coffee,Coffee shop,False
+a3b6ff5a-ef83-4591-b02f-2716f65a803a,2023-07-07,acc_cc,acc_external,55.85,phone,Mobile phone plan,True
+19d312d3-3f50-49d1-864d-5f733503b830,2023-07-07,acc_cc,acc_external,20.63,entertainment,Concert,False
+d14703ab-dbc3-4ec2-9870-2365b040b879,2023-07-08,acc_cc,acc_external,120.57,groceries,Grocery shopping,True
+7900b9ce-bfe4-408f-8d3f-6fe87a08f51b,2023-07-08,acc_cc,acc_external,19.76,transport,Rideshare,False
+4ec3096c-28fa-43e7-ae4e-a150b8c45c0a,2023-07-09,acc_cc,acc_external,8.41,coffee,Coffee & snack,False
+c9ccc5c7-3143-4ddd-a9e1-10030a7f4026,2023-07-10,acc_cc,acc_external,131.8,insurance,Home / tenant insurance,True
+cac874c5-ac55-45a6-9f8b-88933f2cb712,2023-07-12,acc_cc,acc_external,15.27,dining,Takeout,False
+4e40dfab-85fc-4436-b5f9-69759ed6a6fe,2023-07-12,acc_cc,acc_external,45.35,subscriptions,Streaming & software,True
+054a4f50-8e88-42a1-bffd-6064875243a0,2023-07-13,acc_cc,acc_external,5.99,coffee,Café,False
+14c907a6-68f6-4192-afa9-94e3cabbb856,2023-07-14,acc_cc,acc_external,9.57,coffee,Café,False
+56eab36c-2753-49cb-9cdf-00839ed0f054,2023-07-15,acc_income,acc_checking,4500.0,salary,Monthly salary deposit,True
+ed61836e-e8f8-4d2e-863a-e508ed081353,2023-07-15,acc_cc,acc_external,50.8,gym,Gym membership,True
+c22d536e-b80a-4cae-8727-2bc59c09a6bc,2023-07-15,acc_cc,acc_external,112.23,groceries,Grocery shopping,True
+b04311ff-8669-4781-bba0-9798c6768312,2023-07-15,acc_cc,acc_external,2.59,transport,Transit pass top-up,False
+654f1a33-0135-4665-b068-720923be3739,2023-07-16,acc_cc,acc_external,10.32,transport,Parking,False
+3e234654-504c-4cbc-a376-b7e39d6895a6,2023-07-16,acc_cc,acc_external,4.21,coffee,Coffee & snack,False
+0f252d49-6245-4afa-96c2-55e0eafa5770,2023-07-16,acc_cc,acc_external,15.41,entertainment,Movie tickets,False
+867601ee-b833-450e-bced-64375bb486fd,2023-07-17,acc_cc,acc_external,42.49,dining,Lunch out,False
+1a92170a-d084-4d6a-98be-f2c2dcd0af3b,2023-07-17,acc_cc,acc_external,6.66,coffee,Coffee & snack,False
+30f00943-19f0-40ab-8b47-48abf30ec3bb,2023-07-20,acc_cc,acc_external,13.32,transport,Rideshare,False
+ec7df367-404f-4348-9857-21915705b116,2023-07-20,acc_checking,acc_savings,540.0,savings_deposit,Monthly savings transfer,True
+9e57c146-1a55-48a1-9cdc-1fe85e3b5e9f,2023-07-20,acc_cc,acc_external,51.42,dining,Takeout,False
+aa28770d-4483-42a7-abb0-58f1a861631d,2023-07-20,acc_cc,acc_external,7.47,coffee,Coffee shop,False
+15e82235-c0d3-412a-8469-8a11e61cd2b6,2023-07-22,acc_cc,acc_external,28.42,dining,Restaurant dinner,False
+20254b04-01dc-4def-b544-0438b86e3c09,2023-07-22,acc_cc,acc_external,65.32,clothing,Clothing store,False
+082f01a9-1015-4b22-882a-d10a5b75b6fc,2023-07-22,acc_cc,acc_external,128.02,groceries,Grocery shopping,True
+a4bb6f6e-3d56-49a3-8334-e28d986e5646,2023-07-24,acc_cc,acc_external,18.35,entertainment,Concert,False
+079318ff-00ac-493e-9a1e-5a36feed3dfc,2023-07-26,acc_cc,acc_external,5.81,coffee,Café,False
+03781c15-9254-4992-997b-9572c68c9bd5,2023-07-27,acc_cc,acc_external,25.92,dining,Restaurant dinner,False
+f98b6808-4876-488d-b3b8-1200aedf2f89,2023-07-27,acc_cc,acc_external,59.59,clothing,Clothing store,False
+8048a3eb-99b4-480a-808a-d86c908c6327,2023-07-27,acc_cc,acc_external,37.32,entertainment,Concert,False
+8c3aba07-7950-47ea-acbd-767972fb720a,2023-07-28,acc_cc,acc_external,40.39,entertainment,Concert,False
+8a597a63-b3fa-440e-b9af-ea597ed039c4,2023-07-28,acc_checking,acc_cc,3046.01,credit_card_payment,Credit card payment,True
+4753b628-c616-41ef-845e-888e5b0b5574,2023-07-30,acc_cc,acc_external,86.52,clothing,Shoes,False
+7f65ff2b-5e89-447e-81c1-aee3892ec13b,2023-07-30,acc_cc,acc_external,8.16,transport,Parking,False
+f0e435e3-c559-4c89-8c86-7a7f4441d609,2023-08-01,acc_cc,acc_external,1432.4,rent,Monthly rent,True
+5ff9f5e3-ad17-4ce1-87c4-e7b082779d9f,2023-08-01,acc_cc,acc_external,115.53,groceries,Grocery shopping,True
+09373520-da27-4240-ada7-3e91c6ab5f06,2023-08-03,acc_cc,acc_external,92.49,utilities,Electricity bill,True
+f65dcc9d-01e0-4739-a32b-298a27ffc11d,2023-08-03,acc_cc,acc_external,9.45,coffee,Coffee & snack,False
+f51861f8-0a9d-41af-a01a-bec8910f42f5,2023-08-04,acc_cc,acc_external,5.65,coffee,Café,False
+757146e6-0610-4dad-8fe3-d6f3788b3fb6,2023-08-04,acc_cc,acc_external,5.83,transport,Rideshare,False
+6d6eaf96-68c1-4b69-95c9-3f9e1d0e11eb,2023-08-05,acc_cc,acc_external,3.28,transport,Parking,False
+cc64ef68-877c-4526-890a-87ad2659d1df,2023-08-05,acc_cc,acc_external,76.33,internet,Internet service,True
+f260ac0f-e98e-495c-86d8-6daca99e244b,2023-08-06,acc_cc,acc_external,8.6,coffee,Coffee & snack,False
+4dfe6d7a-8ca8-47aa-a53c-2aa301a4a1f9,2023-08-06,acc_cc,acc_external,16.33,transport,Parking,False
+5f9fe673-78ed-43fd-9fa5-d22c55de25fe,2023-08-07,acc_cc,acc_external,55.98,phone,Mobile phone plan,True
+970f383e-3acf-47a4-9122-c2112dfe4df5,2023-08-08,acc_cc,acc_external,112.6,groceries,Grocery shopping,True
+dcc4447a-0e88-4d48-9a47-18bab54b9fc8,2023-08-10,acc_cc,acc_external,131.07,insurance,Home / tenant insurance,True
+5262d4ce-9c6b-48bf-927d-10456c57e0cd,2023-08-10,acc_cc,acc_external,11.87,coffee,Coffee shop,False
+f2b4035f-2fdf-4d29-afb9-16b7646cffab,2023-08-10,acc_cc,acc_external,18.9,transport,Rideshare,False
+624dd35d-1d3f-44e3-afbe-e138b3a8f01f,2023-08-11,acc_cc,acc_external,30.24,dining,Takeout,False
+b2feefa2-fe88-46c8-af41-8c16980bc1a6,2023-08-12,acc_cc,acc_external,46.56,subscriptions,Streaming & software,True
+9784160d-a36e-48b1-8e7c-13f0cdceac38,2023-08-12,acc_cc,acc_external,33.04,dining,Brunch,False
+6b3f694a-96cc-4f3f-91b7-d30c706100fc,2023-08-12,acc_cc,acc_external,6.02,coffee,Coffee & snack,False
+75dae389-72d1-433b-853c-78370a4c023b,2023-08-12,acc_cc,acc_external,8.08,transport,Parking,False
+257e12c6-e667-45b1-9b25-4aebe1269f80,2023-08-14,acc_cc,acc_external,21.37,dining,Takeout,False
+6bf17375-c4ec-42fb-87f3-2d066937ee0e,2023-08-14,acc_cc,acc_external,6.21,coffee,Café,False
+d51a5071-dd27-4bb3-b340-f154369079e5,2023-08-15,acc_savings,acc_external,1646.77,appliances,Washing machine,False
+89a73709-05af-435b-8f74-358113f25bd9,2023-08-15,acc_cc,acc_external,113.02,groceries,Grocery shopping,True
+fdc111ab-354f-4220-9a00-800225b37280,2023-08-15,acc_cc,acc_external,11.36,coffee,Coffee shop,False
+2a863cde-5f7e-4004-82c6-c03ef29870d0,2023-08-15,acc_cc,acc_external,50.93,gym,Gym membership,True
+5a7ebde8-ab80-42db-aeae-f40bc3506f92,2023-08-15,acc_income,acc_checking,4500.0,salary,Monthly salary deposit,True
+31e2339f-8e3d-4a73-9211-4261854b8b8f,2023-08-16,acc_cc,acc_external,6.07,coffee,Coffee & snack,False
+b78743eb-7f15-4337-8457-2f2d91ffe811,2023-08-18,acc_cc,acc_external,13.67,transport,Parking,False
+13b26fc3-d18a-4389-b402-245be08359ce,2023-08-20,acc_cc,acc_external,26.13,dining,Takeout,False
+bee990d1-964d-485a-b471-b1e3b1dc6777,2023-08-20,acc_cc,acc_external,9.71,coffee,Coffee shop,False
+223665a1-5726-4469-bfbd-6b00c6db5e43,2023-08-20,acc_checking,acc_savings,540.0,savings_deposit,Monthly savings transfer,True
+fcc3bd7b-c652-441d-bee1-56c02f21d6ff,2023-08-22,acc_cc,acc_external,99.91,groceries,Grocery shopping,True
+117be123-bfb0-44ad-86c6-d01008cbbfce,2023-08-22,acc_cc,acc_external,34.88,dining,Lunch out,False
+e751df5c-6080-4001-a117-6d16c17ab479,2023-08-22,acc_cc,acc_external,8.51,coffee,Coffee & snack,False
+c5f2a5f9-25d1-4b47-a0b5-a06e474313ae,2023-08-23,acc_cc,acc_external,25.68,personal_care,Haircut,False
+fa45c2cc-7c1f-4179-9320-f59436b4c1cd,2023-08-24,acc_cc,acc_external,8.19,transport,Transit pass top-up,False
+2621b5e4-0d3e-47bc-a1f7-a243af554edb,2023-08-25,acc_cc,acc_external,45.68,personal_care,Haircut,False
+382a23bd-27ea-4fee-b40d-3f79a053ec42,2023-08-27,acc_cc,acc_external,18.62,entertainment,Movie tickets,False
+d66a17bb-ae38-4f08-95f5-a0aea7627cd0,2023-08-28,acc_cc,acc_external,14.99,transport,Parking,False
+b8f3927c-c00b-4b25-b348-79a7030f07cf,2023-08-28,acc_checking,acc_cc,2855.6,credit_card_payment,Credit card payment,True
+49db9d10-151b-4264-80c3-1e9bd081c9e7,2023-08-28,acc_cc,acc_external,18.07,dining,Fast food,False
+ecd28d83-65ac-44ff-9838-9f169d713540,2023-08-28,acc_cc,acc_external,7.67,coffee,Coffee shop,False
+8fb4dbd9-f602-4811-a8bf-5fb0454d0141,2023-08-29,acc_cc,acc_external,25.79,dining,Brunch,False
+16d017f5-8f9a-4d8e-9124-f9d6a9609e77,2023-08-30,acc_cc,acc_external,11.47,personal_care,Personal care products,False
+15366b99-7e0a-4f2b-b837-abd49e6ff02d,2023-08-31,acc_cc,acc_external,5.63,coffee,Coffee shop,False
+3362096b-74fe-4bf5-8d59-b6213093f64e,2023-09-01,acc_cc,acc_external,1437.09,rent,Monthly rent,True
+bff37db5-9ea1-4091-88b5-8a3e33e83bf1,2023-09-01,acc_cc,acc_external,111.03,groceries,Grocery shopping,True
+e74ecdac-d77a-42f9-a4a8-d13be7090d9b,2023-09-01,acc_cc,acc_external,8.26,coffee,Café,False
+8089259e-37ad-4fa6-aae6-b53c778d0865,2023-09-02,acc_cc,acc_external,54.26,clothing,Shoes,False
+0a12aa2e-5da4-4f36-8e12-f0bcfe52465d,2023-09-02,acc_cc,acc_external,9.36,coffee,Café,False
+f0fb7984-46ea-4cca-8c9b-cc1f76978f20,2023-09-03,acc_cc,acc_external,100.19,utilities,Electricity bill,True
+169ca45a-9e60-40c2-8f60-2a5bc56607a6,2023-09-03,acc_cc,acc_external,12.3,transport,Parking,False
+e50f5cd4-0a3d-4133-977a-7fbc05d23c92,2023-09-04,acc_cc,acc_external,61.53,dining,Takeout,False
+b203a507-dbd7-4b24-bf18-6dc496ca0dab,2023-09-05,acc_cc,acc_external,76.52,internet,Internet service,True
+eb700c63-d01d-49bc-b8d6-519f82387c30,2023-09-05,acc_cc,acc_external,9.71,coffee,Coffee & snack,False
+e08640c4-6433-47ec-964f-2c5ed9bb6403,2023-09-05,acc_cc,acc_external,6.24,personal_care,Haircut,False
+7bb1facc-bea3-4cfd-91f5-f666d1b4381c,2023-09-06,acc_cc,acc_external,16.2,entertainment,Movie tickets,False
+8903790f-237f-46a8-afd0-514fac31c551,2023-09-06,acc_cc,acc_external,4.01,coffee,Coffee shop,False
+603113df-d104-4494-a1fa-23082e6b22be,2023-09-07,acc_cc,acc_external,42.24,dining,Fast food,False
+94e5c0a7-4038-4549-a0ae-23e58a80aefc,2023-09-07,acc_cc,acc_external,56.12,phone,Mobile phone plan,True
+8fecdad7-fac5-464c-a683-1335504f4e01,2023-09-08,acc_cc,acc_external,109.35,groceries,Grocery shopping,True
+e65c0def-253f-4574-867d-e07128af96b2,2023-09-09,acc_cc,acc_external,1.02,clothing,Online fashion,False
+920bba52-b6ce-4b25-91cb-d5082f308256,2023-09-10,acc_cc,acc_external,132.71,insurance,Home / tenant insurance,True
+e7c47e3f-87ae-4552-a596-fc59c3c36fe9,2023-09-11,acc_cc,acc_external,9.1,transport,Rideshare,False
+2d15f1bd-3a53-4a46-9059-fa0c4146aad3,2023-09-12,acc_cc,acc_external,45.16,subscriptions,Streaming & software,True
+cc52ae74-a819-4d72-ac54-ca7011850c95,2023-09-12,acc_cc,acc_external,7.07,coffee,Coffee shop,False
+516943ee-543d-4003-86fc-ef707bd65a89,2023-09-12,acc_cc,acc_external,22.6,transport,Rideshare,False
+f21fe2b7-0e9e-4eb9-af03-0a99a5e05f4a,2023-09-15,acc_income,acc_checking,4500.0,salary,Monthly salary deposit,True
+423cca8f-334c-4ca1-8e17-a1118975e4ba,2023-09-15,acc_cc,acc_external,51.05,gym,Gym membership,True
+1c737a84-b933-437d-a90a-371f481d76fb,2023-09-15,acc_cc,acc_external,118.34,groceries,Grocery shopping,True
+90987d62-3071-4950-9629-5ff135dfcc28,2023-09-15,acc_cc,acc_external,6.19,transport,Parking,False
+6ac7a532-d645-47ee-a7ea-e1c489ecbb81,2023-09-18,acc_cc,acc_external,10.35,coffee,Café,False
+4d9366cd-f8db-4b23-8f0e-6c65508b82e6,2023-09-19,acc_cc,acc_external,8.91,coffee,Coffee shop,False
+74ed748a-917f-4ab8-b051-e7ff5d72292c,2023-09-20,acc_checking,acc_savings,540.0,savings_deposit,Monthly savings transfer,True
+9909b2f5-2eb8-45f3-93e1-6fdc1b0e3da8,2023-09-20,acc_cc,acc_external,34.44,entertainment,Event tickets,False
+6923c6a2-ac8b-41e0-b376-2f5da841aa21,2023-09-20,acc_cc,acc_external,17.35,transport,Rideshare,False
+14570c86-03ba-40bd-b34a-7843ee95d400,2023-09-20,acc_cc,acc_external,9.26,coffee,Coffee & snack,False
+d46fed42-149f-47aa-a5e6-01bd3c8d5c57,2023-09-21,acc_cc,acc_external,8.15,coffee,Café,False
+82f852a3-c8d4-4495-b2fa-a0a7eb4e8fa4,2023-09-22,acc_cc,acc_external,99.92,groceries,Grocery shopping,True
+305589c4-818a-4869-8a53-b267f0baf258,2023-09-22,acc_cc,acc_external,7.31,coffee,Coffee shop,False
+34087d20-02c4-435e-a8fc-ec8ff2c8c5e2,2023-09-23,acc_cc,acc_external,12.25,coffee,Coffee shop,False
+6dc1597c-1ceb-42f3-8460-7b798348d756,2023-09-24,acc_cc,acc_external,47.82,dining,Restaurant dinner,False
+51ef48b8-fdd6-4be7-98e3-1b15164a41b4,2023-09-24,acc_cc,acc_external,18.44,entertainment,Movie tickets,False
+6da01083-f60d-482e-a226-c3dacc23f522,2023-09-28,acc_cc,acc_external,5.3,coffee,Café,False
+b4367cd4-e7dd-4856-b51b-219c763003f4,2023-09-28,acc_cc,acc_external,12.61,transport,Parking,False
+6c0b369f-6192-45a8-b113-363ca94b3ad8,2023-09-28,acc_checking,acc_cc,2842.65,credit_card_payment,Credit card payment,True
+18f920b5-53fc-40f4-b4dd-70611c9dda1b,2023-09-29,acc_cc,acc_external,3.2,coffee,Coffee shop,False
+a3381331-a217-42cf-8315-b5f0da0f3361,2023-10-01,acc_cc,acc_external,15.26,transport,Parking,False
+d3e84eb8-6f7e-4101-ad55-731574bcfac7,2023-10-01,acc_cc,acc_external,5.33,coffee,Café,False
+f09ec41f-5513-4104-a53b-2d248f407d32,2023-10-01,acc_cc,acc_external,74.49,clothing,Clothing store,False
+d88e940e-a8ae-40e3-9d91-5d20b82b26b3,2023-10-01,acc_cc,acc_external,1441.79,rent,Monthly rent,True
+497c9dd5-9141-4027-a15a-a7a0f89df3f0,2023-10-01,acc_cc,acc_external,104.03,groceries,Grocery shopping,True
+75d9adbc-f61e-40e7-b443-bb3f1de23318,2023-10-02,acc_cc,acc_external,7.73,coffee,Coffee & snack,False
+da8e3ec3-32a7-4118-92c4-8ce57846e1fa,2023-10-02,acc_cc,acc_external,42.61,dining,Lunch out,False
+f3028d9f-ba7c-4575-8423-f13fee736698,2023-10-03,acc_cc,acc_external,108.4,utilities,Electricity bill,True
+16b22101-ffe8-490d-9112-01e53e93f77e,2023-10-03,acc_cc,acc_external,49.25,entertainment,Event tickets,False
+9c544078-e3a2-47fd-ba78-933ad7768102,2023-10-04,acc_cc,acc_external,31.21,personal_care,Pharmacy,False
+207c3088-6263-44aa-a782-13e24d78ad5f,2023-10-05,acc_cc,acc_external,76.71,internet,Internet service,True
+36f63305-f270-4008-9444-6efa55014afd,2023-10-05,acc_cc,acc_external,10.22,transport,Transit pass top-up,False
+dfe4f770-ef84-4a1b-ac85-bfb613d1faea,2023-10-06,acc_cc,acc_external,15.18,dining,Fast food,False
+428e3762-6114-488e-9479-0ec417af98e4,2023-10-07,acc_cc,acc_external,56.26,phone,Mobile phone plan,True
+36e7e823-eb06-4c62-8c46-d36e2c91a23b,2023-10-07,acc_cc,acc_external,17.15,dining,Restaurant dinner,False
+36184497-e94d-48c8-a59b-e42af91d6e6d,2023-10-07,acc_cc,acc_external,21.86,transport,Transit pass top-up,False
+6912122d-975c-435a-b7f2-28770e605a7f,2023-10-08,acc_cc,acc_external,121.44,groceries,Grocery shopping,True
+151f1d56-b9d9-41d5-8d17-551a739c20d4,2023-10-08,acc_cc,acc_external,5.63,coffee,Coffee shop,False
+fee015ea-47f0-4408-b509-d856f96f999f,2023-10-10,acc_cc,acc_external,132.45,insurance,Home / tenant insurance,True
+a0938c5e-6975-42b1-a70c-62fc58f55d12,2023-10-11,acc_cc,acc_external,6.51,coffee,Café,False
+64d99e27-4069-41f8-8c22-fd730f2fbd22,2023-10-11,acc_cc,acc_external,53.98,entertainment,Event tickets,False
+f2924f76-488d-4ab1-991a-3ab373388089,2023-10-12,acc_cc,acc_external,7.35,coffee,Coffee shop,False
+44d4cb8e-3f2b-40c5-ab3c-dd703691c1ec,2023-10-12,acc_cc,acc_external,12.61,transport,Transit pass top-up,False
+affbbc3c-dd34-4491-b894-c29e238f0309,2023-10-12,acc_cc,acc_external,44.68,subscriptions,Streaming & software,True
+96479245-74b7-49aa-a7a8-f9df76843fc4,2023-10-13,acc_cc,acc_external,40.66,dining,Takeout,False
+ae8adbc7-62c1-44a4-beae-a3f7652c3b2d,2023-10-13,acc_cc,acc_external,5.06,coffee,Coffee shop,False
+e826f02b-994d-4d55-a1d4-22d6b984daae,2023-10-14,acc_cc,acc_external,40.79,dining,Brunch,False
+8a4c9994-6a04-4998-832b-00dc9978c7c0,2023-10-14,acc_cc,acc_external,7.28,coffee,Coffee shop,False
+81d3ad48-2d96-4a87-a959-e99b8afc617e,2023-10-15,acc_income,acc_checking,4500.0,salary,Monthly salary deposit,True
+69e006a2-58e4-4f9a-bc22-6a9d8a833f35,2023-10-15,acc_cc,acc_external,51.18,gym,Gym membership,True
+7ba2281d-ba60-4b87-9610-4757485fb344,2023-10-15,acc_cc,acc_external,101.44,groceries,Grocery shopping,True
+76254d47-df72-4bd2-9b0b-b38bcd4b810c,2023-10-16,acc_cc,acc_external,10.08,transport,Rideshare,False
+54ca18ff-926a-4102-9aba-a193b712d2ad,2023-10-17,acc_cc,acc_external,8.99,coffee,Coffee shop,False
+78977fe6-c487-474b-ba57-9ab0feb77465,2023-10-17,acc_cc,acc_external,5.12,transport,Parking,False
+781f3428-c71a-4168-bc1b-38ffb0b59074,2023-10-19,acc_cc,acc_external,24.67,dining,Takeout,False
+09780c17-3f47-44bf-8a5e-8948458aafbc,2023-10-19,acc_cc,acc_external,10.44,transport,Rideshare,False
+d90170ea-5a68-437d-973e-93fc57ca121c,2023-10-20,acc_checking,acc_savings,540.0,savings_deposit,Monthly savings transfer,True
+f95f5ef6-e232-4614-afe9-19ab3e9b846a,2023-10-21,acc_cc,acc_external,40.65,dining,Takeout,False
+e4e53ea7-c73f-4161-b85e-909139c6f922,2023-10-21,acc_cc,acc_external,21.68,entertainment,Concert,False
+0f2d545f-d056-4b42-ab5d-496b99b2db71,2023-10-22,acc_cc,acc_external,116.6,groceries,Grocery shopping,True
+93850673-ca99-4ed7-be94-7190894c6e71,2023-10-24,acc_cc,acc_external,9.15,coffee,Café,False
+05472f45-67c2-4c31-b9fa-9380453a17fe,2023-10-26,acc_cc,acc_external,7.11,coffee,Coffee shop,False
+ad581791-3c89-4b18-8dc5-864b15f2b2c3,2023-10-27,acc_cc,acc_external,10.56,transport,Parking,False
+d5c129d6-2138-41e6-abb7-e0942cc17886,2023-10-28,acc_cc,acc_external,38.57,personal_care,Pharmacy,False
+59786e45-c6b4-4378-8e48-a0b35d0427e8,2023-10-28,acc_checking,acc_cc,3015.36,credit_card_payment,Credit card payment,True
+9a29cd47-fa05-45f3-80fc-5fe94d21c029,2023-10-30,acc_cc,acc_external,24.1,dining,Lunch out,False
+00feacaa-5dd3-4f42-8fd0-a747b4d5313c,2023-10-30,acc_cc,acc_external,3.33,transport,Parking,False
+696f822b-d2ca-4c5e-9360-6491634ccaa9,2023-10-31,acc_cc,acc_external,55.5,dining,Lunch out,False
+3b25129c-4d5f-4060-91f6-76dd17572fc0,2023-10-31,acc_cc,acc_external,15.74,entertainment,Event tickets,False
+65e16cb2-55d3-4f61-a1fa-15f5586ac5d2,2023-11-01,acc_cc,acc_external,11.47,transport,Rideshare,False
+53df1b2b-d60e-4484-8161-dd8bc019b64a,2023-11-01,acc_cc,acc_external,34.52,dining,Takeout,False
+a74e0906-d493-4a5f-b9fb-08d109555e3b,2023-11-01,acc_cc,acc_external,122.12,groceries,Grocery shopping,True
+8f0a1f18-6cf9-40b4-b4dd-a3357bbed294,2023-11-01,acc_cc,acc_external,1446.51,rent,Monthly rent,True
+7f223363-8a2e-4712-a04a-8b0251dc167c,2023-11-02,acc_cc,acc_external,33.63,dining,Fast food,False
+1bf60c76-fe71-4871-8121-a918c364cd27,2023-11-03,acc_cc,acc_external,118.1,utilities,Electricity bill,True
+7a0078c6-84b2-4d55-b216-897e34d88697,2023-11-03,acc_cc,acc_external,9.66,transport,Rideshare,False
+536a56f4-983c-433b-a3be-1d4609bf9088,2023-11-03,acc_cc,acc_external,20.53,personal_care,Pharmacy,False
+977ba705-779e-4e32-bcda-59fd5cf8be5e,2023-11-05,acc_cc,acc_external,76.9,internet,Internet service,True
+23e13833-0247-4d2d-a2ca-506478573108,2023-11-05,acc_cc,acc_external,3.84,entertainment,Movie tickets,False
+8f0d9c10-ad82-47a2-bb9a-2a96bc12f00d,2023-11-06,acc_cc,acc_external,9.8,coffee,Café,False
+f59db7d8-4aa0-4d4f-9974-502f54770b45,2023-11-06,acc_cc,acc_external,44.75,dining,Brunch,False
+ef0d27f0-c362-4c3d-a664-715937c2a285,2023-11-07,acc_cc,acc_external,56.4,phone,Mobile phone plan,True
+e82100c2-a69a-4ab7-ada9-cb140a360319,2023-11-07,acc_cc,acc_external,49.54,dining,Fast food,False
+98202dfc-89fa-4e8c-9bb1-ffb1b8ac6439,2023-11-08,acc_cc,acc_external,135.19,groceries,Grocery shopping,True
+5c874425-508a-4239-b107-f5ebc98995fc,2023-11-08,acc_cc,acc_external,15.03,entertainment,Video game,False
+64db256e-d2d4-42cf-9113-f6a0539bf540,2023-11-09,acc_cc,acc_external,13.69,transport,Rideshare,False
+a4a47327-0503-4927-b74d-0cf03fd52eec,2023-11-09,acc_cc,acc_external,78.82,clothing,Online fashion,False
+e922527a-9e59-42dc-bf8a-cde0cf43cb32,2023-11-10,acc_cc,acc_external,133.91,insurance,Home / tenant insurance,True
+f063637e-86bc-44bf-8875-cf7a1a9cc576,2023-11-10,acc_cc,acc_external,10.19,coffee,Coffee & snack,False
+f427a42d-c297-4d9c-9085-9176d7150f9b,2023-11-10,acc_cc,acc_external,101.85,clothing,Clothing store,False
+baa19cce-df76-41bb-aef0-f26660ea1821,2023-11-11,acc_cc,acc_external,8.96,coffee,Coffee & snack,False
+7bda8b39-70ef-4c7d-a84c-ab64b89dd54f,2023-11-12,acc_cc,acc_external,46.89,subscriptions,Streaming & software,True
+f1400336-a1d2-4170-9f01-e5fbcdec6a6a,2023-11-12,acc_cc,acc_external,6.69,coffee,Coffee & snack,False
+423de84d-39ea-4396-a228-49b52689bb9e,2023-11-12,acc_cc,acc_external,20.03,transport,Transit pass top-up,False
+55170406-1d86-4913-9849-c3780fc70aba,2023-11-15,acc_cc,acc_external,8.86,transport,Transit pass top-up,False
+39223014-d9de-4f33-b7db-3bb0881e4acd,2023-11-15,acc_cc,acc_external,5.24,coffee,Coffee shop,False
+66a104de-8e7e-4500-9a64-ea98000b5239,2023-11-15,acc_cc,acc_external,35.1,dining,Takeout,False
+34f67931-92b4-4a05-a178-6ca4333f2977,2023-11-15,acc_income,acc_checking,4500.0,salary,Monthly salary deposit,True
+bc303285-b628-494e-8982-acf250df23bb,2023-11-15,acc_cc,acc_external,51.31,gym,Gym membership,True
+e278699a-6d37-4265-839e-5a24c66af0d5,2023-11-15,acc_cc,acc_external,121.3,groceries,Grocery shopping,True
+917d8455-92d5-44b7-973d-b3acb20b1912,2023-11-16,acc_cc,acc_external,15.67,transport,Rideshare,False
+7d488a92-04bc-43c7-af86-e3c476d993c3,2023-11-16,acc_cc,acc_external,18.41,entertainment,Movie tickets,False
+a32b44e8-b56f-4616-ad7e-9bf669a67a3d,2023-11-18,acc_cc,acc_external,14.42,transport,Parking,False
+0b350735-d00e-4986-83e8-cd01dd3d11eb,2023-11-19,acc_cc,acc_external,17.24,transport,Rideshare,False
+f7428fec-1a86-4a53-8f8b-64fa55235eb4,2023-11-20,acc_checking,acc_savings,540.0,savings_deposit,Monthly savings transfer,True
+cd7cb89c-eee4-48ac-8547-c911077e2751,2023-11-22,acc_cc,acc_external,102.9,groceries,Grocery shopping,True
+0f8c3613-7116-4ff0-a6ee-e070eba9b0ca,2023-11-22,acc_cc,acc_external,33.85,dining,Fast food,False
+eb5dca69-42a6-4d3f-ae6b-b538262687f5,2023-11-23,acc_cc,acc_external,8.68,coffee,Coffee & snack,False
+439ae7cd-7360-4e10-82ab-d7f138951261,2023-11-24,acc_cc,acc_external,48.54,dining,Brunch,False
+f06bd9c4-5c2d-4d3c-b567-88df245f1fda,2023-11-24,acc_savings,acc_external,2148.32,home_improvement,Paint & supplies,False
+5a5d6a64-de53-477c-9d4f-e2a4249f4bbb,2023-11-25,acc_cc,acc_external,15.75,transport,Transit pass top-up,False
+135aa6a5-4278-4977-befd-42fa85d41c8d,2023-11-26,acc_cc,acc_external,7.16,coffee,Coffee & snack,False
+6c5c5f80-1c33-4e28-8aaf-20bcc15cc6d0,2023-11-28,acc_checking,acc_cc,3219.66,credit_card_payment,Credit card payment,True
+482724ea-e3a9-41ca-8d06-06727235fbab,2023-11-28,acc_cc,acc_external,7.54,transport,Transit pass top-up,False
+b5ba01bc-3dc8-40d7-8263-376a647126f2,2023-11-29,acc_cc,acc_external,25.15,dining,Restaurant dinner,False
+7d4515ab-9631-4208-b445-9857c5589bd2,2023-11-29,acc_cc,acc_external,5.12,coffee,Coffee & snack,False
+b17ab800-223f-4ae9-a835-735713990552,2023-11-30,acc_cc,acc_external,5.02,coffee,Café,False
+a5d08436-58e8-4ea8-bc30-31d3160fd2b0,2023-11-30,acc_cc,acc_external,13.05,transport,Transit pass top-up,False
+0af408c0-2ca7-4955-bf44-1ea503b0b5bc,2023-12-01,acc_cc,acc_external,1451.25,rent,Monthly rent,True
+aa044810-86ad-4be3-bb45-a05d5f6a41ba,2023-12-01,acc_cc,acc_external,128.51,groceries,Grocery shopping,True
+cab16d41-3764-4ff4-a10a-d7dab37afa37,2023-12-01,acc_cc,acc_external,14.09,transport,Rideshare,False
+14d7b391-5e88-4959-8dac-9fd43bced7ad,2023-12-02,acc_cc,acc_external,5.78,coffee,Coffee & snack,False
+856e1bc7-7bc4-4318-a871-c4efead1fd3f,2023-12-03,acc_cc,acc_external,104.98,utilities,Electricity bill,True
+c7f99817-199d-4c97-9049-e610e314d6e0,2023-12-03,acc_cc,acc_external,43.69,dining,Fast food,False
+1cb92ae7-250a-406f-be2b-20f7e5b87fd7,2023-12-03,acc_cc,acc_external,1.03,coffee,Café,False
+17a8eb3d-4358-463b-8e8f-178cb8125b4f,2023-12-03,acc_cc,acc_external,15.02,transport,Transit pass top-up,False
+8b66a835-b204-460f-bcbf-cf2789db0e4a,2023-12-04,acc_cc,acc_external,28.61,dining,Brunch,False
+af3356bc-a986-4a1d-a55f-015dd5d41ec0,2023-12-05,acc_cc,acc_external,59.81,dining,Fast food,False
+7d8f9def-51a9-45fd-b1e1-633eaf7ccbd6,2023-12-05,acc_cc,acc_external,16.66,transport,Transit pass top-up,False
+c73b2554-db0d-476b-b196-4224a45591d4,2023-12-05,acc_cc,acc_external,77.09,internet,Internet service,True
+a5b07413-ba17-4f36-a606-047b956dc4ae,2023-12-06,acc_cc,acc_external,19.67,dining,Brunch,False
+ba4bb12a-63d6-46f4-9278-106a214492b2,2023-12-06,acc_cc,acc_external,4.85,coffee,Coffee & snack,False
+397ecaff-a72c-4cf3-b9ac-70eadf010b4c,2023-12-06,acc_cc,acc_external,23.18,transport,Parking,False
+5d4c48c0-4e21-4988-b42c-34f52348bebd,2023-12-07,acc_cc,acc_external,56.54,phone,Mobile phone plan,True
+4a43d25e-ed2f-488c-8b71-3a72dce18103,2023-12-07,acc_cc,acc_external,37.02,dining,Lunch out,False
+efa6cfad-a427-4a8b-a5a1-67275ea7d65c,2023-12-07,acc_cc,acc_external,7.99,coffee,Coffee shop,False
+d18e0233-54b0-4d83-985a-34966d8a3136,2023-12-07,acc_cc,acc_external,9.77,entertainment,Event tickets,False
+7f57c0c1-25db-490e-a262-54f83bbe65d2,2023-12-08,acc_cc,acc_external,120.87,groceries,Grocery shopping,True
+f6911099-b9a4-49f3-b7f7-90bb677a44e1,2023-12-08,acc_cc,acc_external,17.32,transport,Rideshare,False
+2cdc12a2-f75c-4449-85df-cb4467190787,2023-12-09,acc_cc,acc_external,46.57,clothing,Shoes,False
+096c4ebb-2671-47ca-a0a0-a69ee98d8fa7,2023-12-10,acc_cc,acc_external,137.16,insurance,Home / tenant insurance,True
+fac514fd-07b2-414b-88b7-47ea6f9b2540,2023-12-11,acc_cc,acc_external,19.09,dining,Restaurant dinner,False
+eff8176f-e3e3-4e7d-b1e5-1d0fabda3cb9,2023-12-11,acc_cc,acc_external,30.2,personal_care,Pharmacy,False
+3aeaed9d-8bd6-48e8-b905-333dfe33ed18,2023-12-12,acc_cc,acc_external,126.66,clothing,Shoes,False
+7ac9b0f8-6ad0-4c02-baa6-c83e690b5c22,2023-12-12,acc_cc,acc_external,44.9,subscriptions,Streaming & software,True
+3202931b-5050-44a1-9de2-27c810cd14f3,2023-12-13,acc_cc,acc_external,8.33,coffee,Coffee & snack,False
+c18bb40b-6c27-448d-9105-df8b3878e7cf,2023-12-14,acc_cc,acc_external,35.22,dining,Brunch,False
+4148cfe4-02be-43f4-b113-e4df247bb2c8,2023-12-15,acc_income,acc_checking,4318.83,salary,Monthly salary deposit,True
+2b03bb40-c730-4387-80ea-80ecfe575a35,2023-12-15,acc_cc,acc_external,51.43,gym,Gym membership,True
+8f09468b-800a-40b5-8ecd-adc2cbf79dcf,2023-12-15,acc_cc,acc_external,121.82,groceries,Grocery shopping,True
+6d7f506b-2585-4d5a-acd5-6304452333c1,2023-12-15,acc_cc,acc_external,23.95,dining,Restaurant dinner,False
+e81865c3-6334-49fe-a63e-c337a2c1149b,2023-12-15,acc_cc,acc_external,77.69,clothing,Shoes,False
+2920880c-e677-4461-8f2a-2aeb20feef26,2023-12-17,acc_cc,acc_external,60.8,dining,Brunch,False
+b880d94a-bec8-4838-bf44-b9dc0bf6dd05,2023-12-18,acc_cc,acc_external,12.32,transport,Rideshare,False
+dab0ce30-3afb-4219-81a5-e9107a5da208,2023-12-19,acc_cc,acc_external,44.96,dining,Lunch out,False
+037d1e3c-4cf6-4207-b941-6b640706974f,2023-12-19,acc_cc,acc_external,8.71,coffee,Coffee shop,False
+9353f1b8-120b-41fa-b4c1-008672e4a312,2023-12-20,acc_cc,acc_external,35.8,dining,Brunch,False
+47671048-098b-4f34-81a6-aa6f963b1c40,2023-12-20,acc_cc,acc_external,23.16,transport,Rideshare,False
+707d3bfa-9f29-4342-b629-309f4945fce3,2023-12-20,acc_checking,acc_savings,518.26,savings_deposit,Monthly savings transfer,True
+3718c0a0-e788-4cfa-8e4b-c8dd1cdbb146,2023-12-21,acc_cc,acc_external,5.41,transport,Rideshare,False
+00f570fe-b769-463d-90c3-bc7992d7a650,2023-12-22,acc_cc,acc_external,7.31,transport,Parking,False
+40471c5f-508f-4ddc-aa73-17091432f9cf,2023-12-22,acc_cc,acc_external,3.88,coffee,Café,False
+09bbedf7-9621-462d-ae63-8d4d028a48db,2023-12-22,acc_cc,acc_external,112.6,groceries,Grocery shopping,True
+75ea5571-2360-407f-8383-03f3826c5698,2023-12-22,acc_cc,acc_external,19.23,dining,Restaurant dinner,False
+d2c6974a-e660-4a10-aa15-7e6446229ccb,2023-12-23,acc_cc,acc_external,24.64,dining,Lunch out,False
+c0582bab-691e-4383-aa42-1150af3f35cc,2023-12-23,acc_cc,acc_external,6.79,coffee,Café,False
+5b855a1d-ee05-499c-accf-a2053c2b3cbb,2023-12-24,acc_cc,acc_external,43.88,dining,Restaurant dinner,False
+69f77e1f-12ef-41ad-acaf-79529fa77ee9,2023-12-24,acc_cc,acc_external,10.94,transport,Transit pass top-up,False
+185d4a5a-7a48-4c7f-915e-3455e6f374c0,2023-12-24,acc_cc,acc_external,7.4,entertainment,Concert,False
+43583718-e79c-49a1-a9f4-2c40e78d91e7,2023-12-25,acc_cc,acc_external,27.67,dining,Brunch,False
+ff3a5d92-8e9b-48c8-bcc7-8edb14dadb47,2023-12-25,acc_cc,acc_external,11.23,transport,Rideshare,False
+1625e5ad-99f4-4dda-9246-91f3aee67abb,2023-12-26,acc_cc,acc_external,34.64,dining,Lunch out,False
+c76235c7-ae8c-4577-9fe5-62d68252bec1,2023-12-27,acc_cc,acc_external,7.01,coffee,Coffee & snack,False
+9af7981f-bef4-4452-98f4-b796559bb5a1,2023-12-27,acc_cc,acc_external,14.6,transport,Parking,False
+06337f76-697e-4671-8fc5-599c5843bbaa,2023-12-28,acc_cc,acc_external,4.29,coffee,Café,False
+5955ff30-e529-487f-acdb-3b54a5574021,2023-12-28,acc_checking,acc_cc,3542.36,credit_card_payment,Credit card payment,True
+4c37d35e-422b-42bb-8376-30c3eb34e3d2,2023-12-29,acc_cc,acc_external,7.66,transport,Transit pass top-up,False
+047f49bc-1cc0-470a-8389-c02a2205bae0,2023-12-30,acc_cc,acc_external,53.5,dining,Takeout,False
+8fa79ddd-b1bf-4042-a6a0-625cad8df7fb,2024-01-01,acc_cc,acc_external,11.88,clothing,Online fashion,False
+b40e253e-6d69-4cd2-b4d7-b94dd7394948,2024-01-01,acc_cc,acc_external,1456.0,rent,Monthly rent,True
+c6d01736-bb11-4e98-88f2-4c8d42c4269a,2024-01-01,acc_cc,acc_external,138.24,groceries,Grocery shopping,True
+f1f4895e-67b0-4f86-beaf-9421695ceaf9,2024-01-02,acc_cc,acc_external,14.99,transport,Transit pass top-up,False
+da936a0e-3045-46f7-bf14-47f186c3b286,2024-01-02,acc_cc,acc_external,26.52,entertainment,Event tickets,False
+6cba0e91-d128-4951-a0f4-5f2dc2c06c1e,2024-01-03,acc_cc,acc_external,81.54,utilities,Electricity bill,True
+c8cab7d1-972b-41fd-86dc-359493bc81ee,2024-01-05,acc_cc,acc_external,77.28,internet,Internet service,True
+89854394-9ebd-4e9f-a3d8-06f6eff52e39,2024-01-05,acc_cc,acc_external,9.79,coffee,Café,False
+028b5ed5-ea4b-4783-af8c-89c4d9a62792,2024-01-06,acc_cc,acc_external,7.38,transport,Transit pass top-up,False
+42d551f3-fc7e-442e-bb3c-42d867373f2f,2024-01-07,acc_cc,acc_external,56.68,phone,Mobile phone plan,True
+dc077b97-64cc-4d3a-9c49-c8a8c1d37302,2024-01-07,acc_cc,acc_external,39.22,clothing,Online fashion,False
+375017eb-4680-43bd-bba2-b21d5b844521,2024-01-07,acc_cc,acc_external,36.66,personal_care,Haircut,False
+2418816a-3dd0-4351-af57-4219cf90c6b3,2024-01-08,acc_cc,acc_external,131.91,groceries,Grocery shopping,True
+5735d748-d191-48db-87a2-26417f54ccd4,2024-01-09,acc_cc,acc_external,23.51,transport,Rideshare,False
+c59bba96-bbe8-4c3b-93c2-716d590a3ec2,2024-01-09,acc_cc,acc_external,5.2,coffee,Coffee & snack,False
+577d95c7-1c44-442c-8d88-b6645ff46d16,2024-01-10,acc_cc,acc_external,7.29,coffee,Café,False
+cceebbaf-b648-4d25-a66b-3940b6e27b12,2024-01-10,acc_cc,acc_external,17.46,transport,Parking,False
+135788a4-6932-4120-8a13-350eae36b7b3,2024-01-10,acc_cc,acc_external,131.26,insurance,Home / tenant insurance,True
+9ef960f7-602b-4142-bc62-e3b7da8df6ba,2024-01-10,acc_cc,acc_external,60.91,dining,Brunch,False
+4ff2dfe0-dcff-4875-9c50-62373e6054be,2024-01-11,acc_cc,acc_external,25.14,dining,Fast food,False
+9b11a3b7-9ba3-4ba1-aeca-7c39aadd7df8,2024-01-11,acc_cc,acc_external,7.57,coffee,Coffee & snack,False
+ff23e75c-db99-4004-9a09-0fa88763c48c,2024-01-12,acc_cc,acc_external,46.42,subscriptions,Streaming & software,True
+07036a64-54a3-4dd1-9e7a-01ed9cdab326,2024-01-14,acc_cc,acc_external,2.85,coffee,Café,False
+b4293b83-057b-4f9e-9339-7e890da41960,2024-01-15,acc_cc,acc_external,51.56,gym,Gym membership,True
+5a0bd806-4de8-4c4e-8052-9e3832b24a88,2024-01-15,acc_cc,acc_external,140.25,groceries,Grocery shopping,True
+d4611b64-c8df-48ee-821f-0194502d4b47,2024-01-15,acc_income,acc_checking,4318.83,salary,Monthly salary deposit,True
+634ca476-435b-42aa-a50e-9334fc81694c,2024-01-16,acc_cc,acc_external,5.0,coffee,Coffee & snack,False
+99e358a0-a6f7-4151-986d-b82e3c707c43,2024-01-17,acc_cc,acc_external,37.2,dining,Takeout,False
+ee9698cd-3000-4fb9-912e-0b15c904ddd7,2024-01-17,acc_cc,acc_external,11.59,transport,Rideshare,False
+d6b70e36-bdef-4715-94b7-e9d75c56d10c,2024-01-19,acc_cc,acc_external,14.82,transport,Transit pass top-up,False
+a934dd5c-07ba-4bea-a658-90ff7b2b7cca,2024-01-20,acc_cc,acc_external,7.91,coffee,Coffee & snack,False
+c75c0721-c990-4552-acaf-f74ade48d926,2024-01-20,acc_checking,acc_savings,518.26,savings_deposit,Monthly savings transfer,True
+a7c2a9c9-4637-44cf-a9ec-5681398e2612,2024-01-21,acc_cc,acc_external,20.35,transport,Parking,False
+96c179b9-c5a9-4699-b22a-710a3c10af4a,2024-01-22,acc_cc,acc_external,142.27,groceries,Grocery shopping,True
+bcceca0d-7615-4643-be52-5be015e84772,2024-01-23,acc_cc,acc_external,7.48,coffee,Coffee & snack,False
+ddfca47a-b1bc-4db5-bdd6-4e7dc28d05bf,2024-01-24,acc_cc,acc_external,7.99,transport,Transit pass top-up,False
+cad4010f-6622-4da4-b57b-3f5cf2f9dbfe,2024-01-26,acc_cc,acc_external,35.71,dining,Takeout,False
+33cbb150-db5c-4420-a023-b06a0cfd5f64,2024-01-27,acc_cc,acc_external,44.28,dining,Fast food,False
+abd39429-aaf4-4097-8a97-14ddf027b090,2024-01-27,acc_cc,acc_external,14.9,transport,Rideshare,False
+515a45ae-3352-49c1-be68-b3c8b243b92d,2024-01-28,acc_cc,acc_external,7.06,coffee,Coffee shop,False
+62077009-5ba5-4445-8ad9-31d0e6d2891d,2024-01-28,acc_cc,acc_external,6.46,transport,Parking,False
+eb7f4bf3-f6c2-4c99-9eaa-8bfa268a9de4,2024-01-28,acc_savings,acc_external,1219.16,home_improvement,Furniture,False
+2a876470-3db6-454e-a900-0a75b24d3c7e,2024-01-28,acc_checking,acc_cc,3031.69,credit_card_payment,Credit card payment,True
+413a273e-38e0-447f-8989-212549d72e15,2024-01-30,acc_cc,acc_external,13.18,transport,Transit pass top-up,False
+2dd70da2-bc9f-4bca-9f5b-dfe01abe9f62,2024-01-30,acc_cc,acc_external,7.86,coffee,Café,False
+d49afbd8-7dae-40f6-8cf4-58ea7573fb68,2024-02-01,acc_cc,acc_external,1460.77,rent,Monthly rent,True
+dc169e39-0264-40e5-91e1-91e075877fb5,2024-02-01,acc_cc,acc_external,144.3,groceries,Grocery shopping,True
+a34a8aff-583e-4e4e-99c9-f868faa94997,2024-02-01,acc_cc,acc_external,8.44,coffee,Coffee & snack,False
+47745162-174a-4ea1-ab99-ea3d06f9ac08,2024-02-01,acc_cc,acc_external,1795.49,car_repair,Brake repair,False
+6a8307fa-6cc2-47ab-a498-5d4bcd41af87,2024-02-03,acc_cc,acc_external,87.54,utilities,Electricity bill,True
+0c7bc85c-7fa9-42a5-b5ed-bc2f61b4f8d1,2024-02-04,acc_cc,acc_external,6.01,coffee,Café,False
+256f2f73-ba31-4520-9a32-5d36a6399d4e,2024-02-04,acc_cc,acc_external,15.37,transport,Parking,False
+8ba51333-525a-41d7-8476-ced9ca5f8f5a,2024-02-05,acc_cc,acc_external,5.43,coffee,Coffee & snack,False
+54caeb7a-e2f2-4467-809f-b3ba907024d4,2024-02-05,acc_cc,acc_external,77.47,internet,Internet service,True
+c150cc79-5d4a-4b68-b415-00ff3c4c67f4,2024-02-07,acc_cc,acc_external,56.82,phone,Mobile phone plan,True
+34dd011a-5877-4a83-bf31-986d09b61e41,2024-02-08,acc_cc,acc_external,129.85,groceries,Grocery shopping,True
+22f35f1a-ed7f-4db8-95a3-7b79cb22db29,2024-02-08,acc_cc,acc_external,6.71,coffee,Coffee & snack,False
+81fa12e5-67a7-412b-8bcb-ec7e150eeda2,2024-02-08,acc_cc,acc_external,60.15,clothing,Online fashion,False
+db310fea-a5fa-4ead-b27a-ba0b02cf84ea,2024-02-09,acc_cc,acc_external,5.28,coffee,Coffee & snack,False
+edcf2238-3d12-487e-8090-95a063d8c50a,2024-02-09,acc_cc,acc_external,6.26,transport,Transit pass top-up,False
+c4fad40c-7e2e-422e-976a-7b07a431c27d,2024-02-10,acc_cc,acc_external,134.53,insurance,Home / tenant insurance,True
+578acb89-12ea-47a5-b868-261495e622b4,2024-02-11,acc_cc,acc_external,25.02,dining,Takeout,False
+d3e90e44-95e8-4826-9179-b01c354a19e1,2024-02-11,acc_cc,acc_external,13.69,transport,Rideshare,False
+24ac6906-4001-4030-a23c-00f45663a6a7,2024-02-12,acc_cc,acc_external,46.39,subscriptions,Streaming & software,True
+bde1c4b2-2f9d-407f-88c7-40cbd86720e5,2024-02-13,acc_cc,acc_external,27.2,dining,Brunch,False
+e3680d98-a54d-4e81-9d83-b638202674ec,2024-02-14,acc_cc,acc_external,43.28,entertainment,Event tickets,False
+34798b16-a596-4bad-92fa-2accb7b0b392,2024-02-15,acc_cc,acc_external,8.86,coffee,Coffee & snack,False
+721e8ec0-269c-4db6-bdb3-c53428a7cad8,2024-02-15,acc_cc,acc_external,126.11,groceries,Grocery shopping,True
+9558f264-4a82-444a-948f-6a721f556511,2024-02-15,acc_cc,acc_external,38.63,dining,Brunch,False
+2297d73b-6c35-40ef-bbd6-068d78722a5f,2024-02-15,acc_income,acc_checking,4318.83,salary,Monthly salary deposit,True
+a4f7f19e-2561-459b-8408-9d1bc74806f1,2024-02-15,acc_cc,acc_external,51.69,gym,Gym membership,True
+d22458ee-bf4e-44cc-99f7-a6c0fb3738a8,2024-02-16,acc_cc,acc_external,62.39,dining,Fast food,False
+f2eacb26-5086-414e-aa24-a1da4f3f4665,2024-02-17,acc_cc,acc_external,78.28,clothing,Clothing store,False
+2aaed550-61a9-4392-8729-fe56baf81c7e,2024-02-19,acc_cc,acc_external,7.99,coffee,Coffee & snack,False
+328fd98e-0b7b-4d6b-af80-623df8d75d53,2024-02-20,acc_checking,acc_savings,518.26,savings_deposit,Monthly savings transfer,True
+a5dc22b4-86e8-4196-a797-267f419cbab7,2024-02-22,acc_cc,acc_external,134.51,groceries,Grocery shopping,True
+73c24f61-b309-46e4-bd74-d926b91a3efd,2024-02-22,acc_cc,acc_external,28.32,dining,Lunch out,False
+ce1ecb30-c07a-4489-bc7c-3b9e9753713f,2024-02-23,acc_cc,acc_external,22.3,dining,Brunch,False
+5ff2de26-90db-4f5f-8e5d-35941e353a20,2024-02-23,acc_cc,acc_external,6.51,coffee,Café,False
+2b2d48d8-d812-4de5-bf4e-ecc34550694c,2024-02-24,acc_cc,acc_external,7.71,coffee,Coffee & snack,False
+7bac1be7-431c-4f4a-b1fc-6c62a0cd96b8,2024-02-25,acc_cc,acc_external,9.39,coffee,Coffee & snack,False
+0c7da8f0-c209-4530-a422-9bedbf497af1,2024-02-26,acc_cc,acc_external,10.08,coffee,Café,False
+f19995c1-b105-4f17-a5af-d1699ba1571b,2024-02-27,acc_cc,acc_external,9.04,coffee,Coffee & snack,False
+9a2c53dc-4793-450a-a4b1-ef675b0c31fa,2024-02-28,acc_cc,acc_external,88.27,clothing,Shoes,False
+caa5d585-529e-4cb4-a182-7e9c91da9ad0,2024-02-28,acc_cc,acc_external,23.15,transport,Rideshare,False
+64892536-44f6-4754-8565-dd4db5fc234c,2024-02-28,acc_checking,acc_cc,4943.71,credit_card_payment,Credit card payment,True
+8a580e64-55fd-4be6-ba1f-3985792d8305,2024-02-28,acc_cc,acc_external,41.21,dining,Fast food,False
+d39ddb9d-719d-4c13-911b-266fae644fef,2024-02-28,acc_cc,acc_external,12.23,coffee,Café,False
+fe8aeda4-d5fb-4088-8aee-620312ed6dce,2024-02-29,acc_cc,acc_external,7.6,coffee,Coffee & snack,False
+22a30ff7-b380-4dfb-967b-7800e8531ce3,2024-03-01,acc_cc,acc_external,1465.55,rent,Monthly rent,True
+8d6be291-ee92-459c-bb0f-869b46907b75,2024-03-01,acc_cc,acc_external,152.33,groceries,Grocery shopping,True
+8b5d5d88-9717-43b9-93fa-2c4a19114139,2024-03-01,acc_cc,acc_external,9.57,coffee,Café,False
+d2d5b65a-87c3-4b3c-91cb-3ae37d45907f,2024-03-02,acc_cc,acc_external,30.37,dining,Takeout,False
+b199ad49-b416-4b95-98ba-e6b91dd0dde5,2024-03-02,acc_cc,acc_external,6.94,coffee,Coffee shop,False
+6a7ec833-ef0a-4d45-88f4-848d2fb8f1de,2024-03-03,acc_cc,acc_external,7.55,coffee,Coffee shop,False
+e700555e-979f-4779-9a72-9100d95c845e,2024-03-03,acc_cc,acc_external,2.73,transport,Transit pass top-up,False
+93878a17-d080-479c-aecc-be08599a3247,2024-03-03,acc_cc,acc_external,107.06,utilities,Electricity bill,True
+553178c2-1375-4435-b218-91cc4160c483,2024-03-04,acc_cc,acc_external,12.66,transport,Transit pass top-up,False
+83b63347-f53a-45fb-83f1-cb275740396a,2024-03-05,acc_cc,acc_external,77.66,internet,Internet service,True
+6a6596c5-2ae9-4bca-a9dc-6a6b1dd91de8,2024-03-05,acc_cc,acc_external,35.67,dining,Lunch out,False
+1e44665f-ab93-470e-9289-95a3f1a15229,2024-03-05,acc_cc,acc_external,5.06,transport,Parking,False
+e3922243-7c48-464a-a4b5-1405b1d01028,2024-03-06,acc_cc,acc_external,3.83,coffee,Coffee shop,False
+28837d76-2a11-4954-94da-ae7bc148b622,2024-03-06,acc_cc,acc_external,28.98,dining,Lunch out,False
+d453d472-c43b-4a6a-96b1-bbfc55012ea0,2024-03-07,acc_cc,acc_external,26.19,dining,Lunch out,False
+dd8056af-7158-43ab-bbd8-3e32902681ae,2024-03-07,acc_cc,acc_external,56.96,phone,Mobile phone plan,True
+c244911d-3218-4533-a908-21011479856c,2024-03-08,acc_cc,acc_external,149.14,groceries,Grocery shopping,True
+3de81359-3449-4167-8047-447b23ff99b1,2024-03-08,acc_cc,acc_external,6.73,coffee,Coffee & snack,False
+128ff2fc-6e75-4314-8a6f-83e90dd88f86,2024-03-10,acc_cc,acc_external,134.25,insurance,Home / tenant insurance,True
+9efd4ff4-94f4-4a78-ae57-31040c16a31c,2024-03-11,acc_cc,acc_external,50.18,dining,Restaurant dinner,False
+bb5b8291-4def-44f1-84de-b7e59e0d6218,2024-03-11,acc_cc,acc_external,8.35,coffee,Coffee shop,False
+c14ff07a-394f-4b47-ac60-04a2b5172169,2024-03-12,acc_cc,acc_external,43.85,subscriptions,Streaming & software,True
+7784263f-bc7a-4a5c-ae85-154729139984,2024-03-12,acc_cc,acc_external,3.09,transport,Transit pass top-up,False
+55f17170-fbda-4c72-8b5b-fabf7d0aff83,2024-03-13,acc_cc,acc_external,22.09,dining,Brunch,False
+eb2ca539-f586-4472-be22-c326e6a49113,2024-03-13,acc_cc,acc_external,4.25,coffee,Coffee shop,False
+a7a4b40e-d855-4536-936f-6dd79e227609,2024-03-14,acc_cc,acc_external,35.31,personal_care,Personal care products,False
+62980cf9-4934-4ac3-86a6-234b00608277,2024-03-15,acc_income,acc_checking,4318.83,salary,Monthly salary deposit,True
+c8e61677-b9ef-4ac2-ab97-694d72681bb4,2024-03-15,acc_cc,acc_external,51.81,gym,Gym membership,True
+bc435ca5-44c4-4d1d-9bb9-5354c448a786,2024-03-15,acc_cc,acc_external,139.15,groceries,Grocery shopping,True
+60fefa0f-bf4a-41d1-986f-e763132a27b3,2024-03-15,acc_cc,acc_external,8.43,coffee,Coffee shop,False
+8f6336f6-d091-4b61-8907-19f81d45d55e,2024-03-16,acc_cc,acc_external,39.43,dining,Brunch,False
+23d9f2c1-4028-4834-89ce-c5c01c104e7b,2024-03-17,acc_cc,acc_external,5.46,coffee,Coffee shop,False
+b4dd8774-cb92-4f2f-ba28-b1878b4e8f1e,2024-03-17,acc_cc,acc_external,47.23,dining,Lunch out,False
+a060174b-8a4f-45f2-b447-666a2150f378,2024-03-19,acc_cc,acc_external,16.95,transport,Transit pass top-up,False
+791e9d4c-6a48-45b6-8a69-5de62e19f0db,2024-03-20,acc_cc,acc_external,4.77,coffee,Coffee & snack,False
+c117ace3-a232-44c2-9203-2b80dbd4e5e4,2024-03-20,acc_checking,acc_savings,518.26,savings_deposit,Monthly savings transfer,True
+501cebf8-d430-4f6f-8f6f-76c89cba592d,2024-03-21,acc_cc,acc_external,8.29,coffee,Coffee & snack,False
+4aa7a10c-e0b2-433d-b7e8-89611df6a2ee,2024-03-21,acc_cc,acc_external,16.34,transport,Transit pass top-up,False
+f0d78221-40dd-4225-8f26-e1ece2a71787,2024-03-22,acc_cc,acc_external,163.17,groceries,Grocery shopping,True
+ba75d4a4-6835-48ba-a78f-0bdc42fe2be5,2024-03-23,acc_cc,acc_external,11.09,transport,Transit pass top-up,False
+f55952b0-4328-4aee-bd3b-e8d96b20d0fb,2024-03-25,acc_cc,acc_external,4.92,coffee,Coffee & snack,False
+d94d6bac-9d35-4eb8-8177-0066a500afb1,2024-03-25,acc_cc,acc_external,10.55,transport,Parking,False
+e71b1338-90aa-421e-9c09-1bee988b70d3,2024-03-25,acc_cc,acc_external,37.03,personal_care,Pharmacy,False
+db676919-a52f-4295-a3f6-75ef5c9edd75,2024-03-26,acc_cc,acc_external,5.0,transport,Transit pass top-up,False
+56846bbe-9179-4ae8-8680-4934eeee7d2d,2024-03-28,acc_checking,acc_cc,3063.57,credit_card_payment,Credit card payment,True
+024d44db-bf18-409c-be44-3a4b089f4057,2024-03-29,acc_cc,acc_external,7.12,coffee,Café,False
+fd98f107-3a97-48ee-bf9b-14d40d6aa449,2024-04-01,acc_cc,acc_external,1470.35,rent,Monthly rent,True
+b908cdc9-5de4-45e7-aa67-7e692f4ee204,2024-04-01,acc_cc,acc_external,140.11,groceries,Grocery shopping,True
+94ea1b80-7b4e-4a61-8798-aea5116688a5,2024-04-02,acc_cc,acc_external,8.84,coffee,Coffee & snack,False
+6b4449ac-934d-48c6-bd99-832784acd7d1,2024-04-02,acc_cc,acc_external,55.2,dining,Takeout,False
+be168487-0741-44eb-9d5e-0e97dc0d6351,2024-04-03,acc_cc,acc_external,99.73,utilities,Electricity bill,True
+bf732a39-5ebd-49e8-a4dc-667830e57169,2024-04-03,acc_cc,acc_external,50.24,dining,Takeout,False
+6bfa6b2e-df0d-4600-8350-2dc757f919a5,2024-04-03,acc_cc,acc_external,7.29,coffee,Coffee shop,False
+1b3c33d1-2b5c-4ca5-b259-12cb8427ade7,2024-04-04,acc_cc,acc_external,28.78,dining,Restaurant dinner,False
+2fe4c8b5-4441-496b-8ea3-e3225f588514,2024-04-05,acc_cc,acc_external,77.85,internet,Internet service,True
+b997310a-f1bf-4c67-98eb-02b5cd832fe8,2024-04-05,acc_cc,acc_external,7.29,coffee,Coffee shop,False
+98c27baf-810d-4d69-b1e3-1a83c382049e,2024-04-06,acc_cc,acc_external,33.18,dining,Lunch out,False
+892101f8-8c96-49d1-a1ed-28e6050bf0fd,2024-04-06,acc_cc,acc_external,8.38,coffee,Café,False
+38b1c7db-8224-4005-8887-0bd48f584af6,2024-04-07,acc_cc,acc_external,57.1,phone,Mobile phone plan,True
+fdc3fb94-9af2-44a0-9528-159c8395a9ca,2024-04-07,acc_cc,acc_external,4.61,coffee,Café,False
+a9e29e5b-6dbc-4047-9af1-e00e4417b3ff,2024-04-08,acc_cc,acc_external,139.97,groceries,Grocery shopping,True
+4cdc396d-b87f-484d-9dcc-24cd712abce1,2024-04-08,acc_cc,acc_external,10.53,coffee,Café,False
+d0e8b84b-d88c-4249-86b1-2c9713f232c5,2024-04-09,acc_cc,acc_external,13.34,transport,Transit pass top-up,False
+d71cb6f2-cc6d-454b-896e-e0d934944c96,2024-04-10,acc_cc,acc_external,72.75,clothing,Clothing store,False
+98b25926-b2ec-45c1-a536-42ee04d22bd6,2024-04-10,acc_cc,acc_external,6.36,coffee,Coffee shop,False
+234ac96c-d1de-47c7-8240-0b314ad34bde,2024-04-10,acc_cc,acc_external,20.68,transport,Parking,False
+504b6a2b-43b7-414d-b18c-39d6e7bc594d,2024-04-10,acc_cc,acc_external,76.29,dining,Lunch out,False
+89033d34-c6d3-4550-a7a0-99e3687cdbcc,2024-04-10,acc_cc,acc_external,133.63,insurance,Home / tenant insurance,True
+70f4b6df-a831-443c-90b0-c72a324d49fc,2024-04-11,acc_cc,acc_external,5.22,coffee,Café,False
+48c638d1-1c24-4cf8-98db-c78284df7ac2,2024-04-12,acc_cc,acc_external,46.38,subscriptions,Streaming & software,True
+302318ed-0538-405f-85a4-2cf8c287588e,2024-04-12,acc_cc,acc_external,8.4,transport,Transit pass top-up,False
+03ca1e94-f214-46ae-847d-9fd15460e05e,2024-04-12,acc_cc,acc_external,42.08,personal_care,Pharmacy,False
+71392b59-6e60-4284-a9ad-2e25ec45a00c,2024-04-13,acc_cc,acc_external,69.39,dining,Fast food,False
+503c7b64-1b97-46b9-8391-9778cf8089f8,2024-04-14,acc_cc,acc_external,4.82,transport,Rideshare,False
+c3ee44dd-8ee0-4080-aaf7-2ed60baf267b,2024-04-15,acc_cc,acc_external,124.78,groceries,Grocery shopping,True
+cd378c30-cb6a-442c-b34b-cc8a6873ff4f,2024-04-15,acc_income,acc_checking,4318.83,salary,Monthly salary deposit,True
+8737e0c2-6ca4-40ba-b4b6-de296acf36dc,2024-04-15,acc_cc,acc_external,51.94,gym,Gym membership,True
+3618c767-3d1f-4354-a36f-5b3ef3d45ed7,2024-04-18,acc_cc,acc_external,10.47,coffee,Coffee & snack,False
+912973b3-81c4-49bf-bc78-fea5d0dfbff2,2024-04-18,acc_cc,acc_external,17.8,transport,Transit pass top-up,False
+aff3e7d3-a425-4f5d-9550-527fbac0f185,2024-04-19,acc_cc,acc_external,6.33,coffee,Coffee shop,False
+2e8cf01f-cb2e-4d29-a58c-27e5e68f9dc9,2024-04-19,acc_cc,acc_external,14.65,transport,Parking,False
+1d301f84-0570-4e13-be12-a10cff5fa110,2024-04-19,acc_cc,acc_external,31.21,personal_care,Pharmacy,False
+c9c4be21-4f4a-44d1-b70b-c83e2686f48b,2024-04-20,acc_checking,acc_savings,518.26,savings_deposit,Monthly savings transfer,True
+7411c432-b9f8-420b-83b4-bbe79d6339ec,2024-04-20,acc_cc,acc_external,37.59,dining,Restaurant dinner,False
+e5420265-e6ac-4c99-b91d-3f4981a5e72a,2024-04-21,acc_cc,acc_external,6.14,coffee,Coffee shop,False
+7ce21ae1-0a1e-4b33-87af-2b571a774d3d,2024-04-22,acc_cc,acc_external,150.22,groceries,Grocery shopping,True
+78fc1fd5-2d2c-4e18-8fae-92974659560c,2024-04-22,acc_cc,acc_external,7.19,coffee,Coffee shop,False
+6bd398b0-0bd3-4e68-9656-67c6ac7fcab4,2024-04-22,acc_cc,acc_external,2.31,transport,Parking,False
+d4d6d823-d88b-47c8-95bd-eb823e09b2c2,2024-04-23,acc_cc,acc_external,5.93,coffee,Coffee shop,False
+f2ea2ece-aaec-429d-b010-3fe6e39f79cb,2024-04-23,acc_cc,acc_external,54.6,clothing,Online fashion,False
+48d92570-23b5-4589-9a83-bdc5863d273a,2024-04-24,acc_cc,acc_external,14.09,transport,Rideshare,False
+f3b9cb0d-d09c-4b02-8cad-ab892e1c401f,2024-04-25,acc_cc,acc_external,4.84,coffee,Coffee & snack,False
+e2698755-8dc9-4ff1-852f-5c2499268c1b,2024-04-25,acc_cc,acc_external,11.24,transport,Rideshare,False
+03c36914-31fb-48d9-9fa1-d32111ec8fe9,2024-04-28,acc_cc,acc_external,7.12,coffee,Coffee & snack,False
+82598fe0-f3b7-4e9c-8533-c5d862a45c0d,2024-04-28,acc_cc,acc_external,4.3,transport,Transit pass top-up,False
+82cbf73e-a6d4-4400-b12c-002371b51547,2024-04-28,acc_checking,acc_cc,3268.66,credit_card_payment,Credit card payment,True
+aeb7bcfc-9054-4b63-84c1-0a06a8434b33,2024-04-29,acc_cc,acc_external,44.95,entertainment,Event tickets,False
+f8f08c67-2b07-4ca5-8638-a4b3f7a407bb,2024-05-01,acc_cc,acc_external,135.35,groceries,Grocery shopping,True
+86791b3f-44a9-4ada-92d9-632f985697e9,2024-05-01,acc_cc,acc_external,1475.16,rent,Monthly rent,True
+4f86d791-9cf3-4bc7-ac84-037636ea916b,2024-05-02,acc_cc,acc_external,6.54,coffee,Coffee shop,False
+2a7680bd-9d2b-40e9-b7b3-1f0693a664d8,2024-05-02,acc_cc,acc_external,26.2,dining,Fast food,False
+d7598a0b-d609-4c38-86b1-1387f71f5905,2024-05-03,acc_cc,acc_external,90.98,utilities,Electricity bill,True
+90612e5e-1d55-4187-81a0-83ede57897c4,2024-05-03,acc_cc,acc_external,36.72,dining,Brunch,False
+832efe54-8d87-4a4e-ac6e-f366395ad1c7,2024-05-03,acc_cc,acc_external,7.48,coffee,Café,False
+570ab114-7ae2-4e93-a48c-e5c33a3cbe6f,2024-05-03,acc_cc,acc_external,17.4,transport,Transit pass top-up,False
+7df78c52-9cd7-4d40-a1fe-10b753b8beec,2024-05-05,acc_cc,acc_external,78.04,internet,Internet service,True
+1f1790da-7852-4c69-81ce-3baac41acbbe,2024-05-06,acc_cc,acc_external,3.7,coffee,Coffee & snack,False
+75aa467e-f178-4a74-816e-c39db6ac579b,2024-05-07,acc_cc,acc_external,57.24,phone,Mobile phone plan,True
+aa35b377-8768-4652-9e8d-4d9ac38b9d81,2024-05-07,acc_cc,acc_external,31.35,dining,Takeout,False
+4b7a4a6c-c3f2-43bc-9fdf-7610b7d54ea8,2024-05-08,acc_cc,acc_external,147.42,groceries,Grocery shopping,True
+75d564dc-ed2a-4953-bac1-f3f6d5617814,2024-05-09,acc_cc,acc_external,2.46,coffee,Coffee & snack,False
+4f841dbd-9fcf-4036-9f01-04432f38f1f4,2024-05-09,acc_cc,acc_external,22.9,transport,Parking,False
+1a73f3b4-0427-4c6c-8913-e215c1e6894c,2024-05-10,acc_cc,acc_external,133.72,insurance,Home / tenant insurance,True
+baeeb74d-1001-4345-95f8-0f8a4c2a7b10,2024-05-12,acc_cc,acc_external,46.12,subscriptions,Streaming & software,True
+047870ff-dc82-47a2-b2f6-848f3de06f28,2024-05-12,acc_cc,acc_external,25.28,entertainment,Concert,False
+653d020b-aa21-4057-8fa3-abf565972f35,2024-05-14,acc_cc,acc_external,8.84,coffee,Coffee & snack,False
+5c6adb17-a473-4b19-a67b-85dc66e6d130,2024-05-15,acc_cc,acc_external,8.56,coffee,Coffee & snack,False
+b1301576-8f01-45b4-bdc1-66e049659bb2,2024-05-15,acc_cc,acc_external,129.58,groceries,Grocery shopping,True
+d3568006-8c58-4bd2-bb5e-2fe49b607a00,2024-05-15,acc_income,acc_checking,4318.83,salary,Monthly salary deposit,True
+c80623de-6956-49b6-b052-ccbc77900d8f,2024-05-15,acc_cc,acc_external,52.07,gym,Gym membership,True
+277cf161-a39a-40f9-8dad-d025e70b6382,2024-05-16,acc_cc,acc_external,28.01,dining,Restaurant dinner,False
+6815c222-84a7-4072-b347-5b6ba81533a9,2024-05-16,acc_cc,acc_external,7.57,coffee,Coffee & snack,False
+10f5f2fc-534d-48df-a245-d4ab1d995a7f,2024-05-17,acc_cc,acc_external,26.26,entertainment,Video game,False
+367a3dbc-b46a-4d3b-b202-1664d03d58c5,2024-05-18,acc_cc,acc_external,8.61,coffee,Coffee shop,False
+f414778e-ea82-4b8a-b07e-7884ffa105a3,2024-05-19,acc_cc,acc_external,20.72,dining,Lunch out,False
+d6685ac0-eb81-4ccd-b438-7a656ed744d9,2024-05-19,acc_cc,acc_external,11.96,coffee,Café,False
+4555320b-70b1-412a-968a-42fa823043b2,2024-05-20,acc_checking,acc_savings,518.26,savings_deposit,Monthly savings transfer,True
+2d5b2eeb-39bd-4627-b4fe-26fdbecbf4a8,2024-05-21,acc_cc,acc_external,48.9,dining,Restaurant dinner,False
+e1ef682a-b3f9-41d9-a689-b67909263188,2024-05-21,acc_cc,acc_external,13.89,transport,Transit pass top-up,False
+2e56ecb5-4d7b-4f5f-8453-7e2ac1bfc27b,2024-05-22,acc_cc,acc_external,135.85,groceries,Grocery shopping,True
+95980709-e2b8-403e-9dca-25cd2640775c,2024-05-22,acc_cc,acc_external,7.23,transport,Transit pass top-up,False
+6718d47d-5418-4de1-8cac-54f1fa888069,2024-05-23,acc_cc,acc_external,8.72,coffee,Café,False
+efa4414f-01b0-469c-b77b-ca5d3f58d35c,2024-05-24,acc_cc,acc_external,11.77,transport,Rideshare,False
+984d0f5e-9633-405d-9cb3-777922461342,2024-05-27,acc_cc,acc_external,8.25,coffee,Café,False
+5000049e-10cb-4fa3-8334-08e24161d150,2024-05-28,acc_checking,acc_cc,2925.8,credit_card_payment,Credit card payment,True
+dee7b2c2-0b58-4a25-89ea-8ac2d18068cd,2024-05-29,acc_cc,acc_external,42.24,personal_care,Personal care products,False
+4c7b7317-2733-451e-928a-37a4807f6a00,2024-06-01,acc_cc,acc_external,1479.99,rent,Monthly rent,True
+02822264-b173-4c8a-ab1d-10d59cfff6da,2024-06-01,acc_cc,acc_external,130.61,groceries,Grocery shopping,True
+316c3078-648e-41e9-89b8-16cc5048511b,2024-06-01,acc_cc,acc_external,6.92,coffee,Coffee & snack,False
+c54ac51a-2c0e-46fd-b3aa-876addec80a6,2024-06-02,acc_cc,acc_external,2.83,dining,Lunch out,False
+82a17dc0-f4d0-4fa7-8f14-ddda8d366453,2024-06-02,acc_cc,acc_external,16.14,transport,Transit pass top-up,False
+ff9d4905-f056-42b8-a14c-2f6937f03ff7,2024-06-02,acc_cc,acc_external,41.67,entertainment,Video game,False
+506e1ded-d419-47f7-bd1d-e9ec87f2954a,2024-06-03,acc_cc,acc_external,123.37,utilities,Electricity bill,True
+ed140902-6108-4068-89d3-2677dbf9fcd0,2024-06-05,acc_cc,acc_external,78.23,internet,Internet service,True
+156e07be-f185-4d24-b20c-456e77d62b74,2024-06-05,acc_cc,acc_external,9.28,transport,Transit pass top-up,False
+5e6bd1d4-a8bd-435b-a699-4b07a7bcd5cc,2024-06-07,acc_cc,acc_external,57.38,phone,Mobile phone plan,True
+d63d1d27-9376-4b1a-852b-d032718bd32a,2024-06-07,acc_cc,acc_external,5.25,coffee,Coffee & snack,False
+712b971f-c093-447b-8f4d-cb543d648575,2024-06-08,acc_cc,acc_external,111.76,groceries,Grocery shopping,True
+a0aa827c-7229-4145-9865-089d7be8ddaf,2024-06-09,acc_cc,acc_external,6.14,coffee,Coffee shop,False
+1103ad91-c1d2-45e2-83f2-14d255d27cd4,2024-06-10,acc_cc,acc_external,8.58,coffee,Café,False
+9f4b5e90-c213-410c-a7a0-d0876a5f246d,2024-06-10,acc_cc,acc_external,138.3,insurance,Home / tenant insurance,True
+52193cc8-49f2-4c76-9c69-2f95c5cc42a8,2024-06-11,acc_cc,acc_external,16.66,transport,Transit pass top-up,False
+7351f2cd-2b94-4c9c-9909-b157e9d818ec,2024-06-12,acc_cc,acc_external,47.8,subscriptions,Streaming & software,True
+e297fea7-e54b-4f67-ae5a-a82af3f980e9,2024-06-12,acc_cc,acc_external,12.02,transport,Transit pass top-up,False
+ee4378d2-1a26-48c9-8118-ff1f89ec7077,2024-06-13,acc_cc,acc_external,5.28,coffee,Café,False
+bf58be6d-dce6-4771-a13a-123675fd2d7e,2024-06-14,acc_cc,acc_external,10.0,coffee,Coffee shop,False
+865c6264-3fa1-4c3e-8026-412578d6c817,2024-06-14,acc_cc,acc_external,8.43,entertainment,Video game,False
+c93bcf9f-51f3-4601-b643-aeae73a3b1bf,2024-06-15,acc_cc,acc_external,119.81,groceries,Grocery shopping,True
+4a68b8ea-debd-4e00-a680-fb3dc71144c5,2024-06-15,acc_cc,acc_external,52.2,gym,Gym membership,True
+abee9c84-9df6-4524-87be-5365aa4e48d8,2024-06-16,acc_cc,acc_external,9.37,transport,Rideshare,False
+20721de4-30a5-4c88-93ad-030880ebc246,2024-06-17,acc_cc,acc_external,4.57,coffee,Café,False
+e432a401-2f89-44c0-8a6e-71c7e6c927ff,2024-06-17,acc_cc,acc_external,18.0,transport,Parking,False
+6938f84f-0af2-4428-924b-71eb61fd4e32,2024-06-18,acc_cc,acc_external,48.37,personal_care,Personal care products,False
+9602deed-8b7a-4a1f-b36f-3cd922672061,2024-06-20,acc_cc,acc_external,4.05,coffee,Coffee shop,False
+a90870d1-c2ff-4e22-8177-aa155321a703,2024-06-20,acc_checking,acc_savings,570.93,savings_deposit,Monthly savings transfer,True
+768e1c63-79db-4079-babb-4c6f309c081a,2024-06-22,acc_cc,acc_external,110.23,groceries,Grocery shopping,True
+a70367ce-e631-4912-b8cd-cf19f51f4a2d,2024-06-22,acc_cc,acc_external,11.55,transport,Transit pass top-up,False
+e2fbe3f8-0e0e-4c2c-86a4-b35bef899dbb,2024-06-24,acc_cc,acc_external,139.41,clothing,Online fashion,False
+a24050fc-8e08-4460-949c-34b941311025,2024-06-25,acc_cc,acc_external,56.74,dining,Takeout,False
+bbf34413-2189-4ddf-b9bc-a1710dda7b1f,2024-06-25,acc_cc,acc_external,16.47,transport,Parking,False
+892480d6-18d1-46f4-8852-3ada43485424,2024-06-26,acc_cc,acc_external,19.82,transport,Parking,False
+a706a4ff-a3a1-4d19-8a40-3d06f43d6ebd,2024-06-26,acc_cc,acc_external,86.9,clothing,Online fashion,False
+0137ad26-0c76-492a-9f86-d6f48d6b612e,2024-06-27,acc_cc,acc_external,3.4,coffee,Coffee & snack,False
+edc86013-8075-4a20-9f82-01739ea1c2cb,2024-06-27,acc_cc,acc_external,43.04,personal_care,Haircut,False
+99cc908b-e970-4fe4-8d9e-1729aa037b42,2024-06-28,acc_cc,acc_external,15.17,transport,Parking,False
+19fc63e6-e794-477c-9a94-18dde98bdce2,2024-06-28,acc_checking,acc_cc,3117.98,credit_card_payment,Credit card payment,True
+fa389ec0-108a-4850-8973-14d0faaef1c1,2024-07-01,acc_cc,acc_external,1484.83,rent,Monthly rent,True
+734e5381-eb53-4be4-9f4e-c69f808bf38a,2024-07-01,acc_cc,acc_external,121.02,groceries,Grocery shopping,True
+4cfeec0f-f8a8-4f55-8b9a-2edf7819450e,2024-07-01,acc_cc,acc_external,10.14,coffee,Coffee shop,False
+a9559925-5646-49fe-8f49-0c1dd7c4846c,2024-07-02,acc_savings,acc_external,2288.34,travel,Vacation package,False
+6564d32f-9012-4cff-9944-8f83f729bfcc,2024-07-03,acc_cc,acc_external,123.74,utilities,Electricity bill,True
+f0811117-4a1f-4148-94f4-5b89bf42afe8,2024-07-03,acc_cc,acc_external,15.02,transport,Rideshare,False
+614e68b7-b4e9-45b3-96c5-cf027cda3959,2024-07-04,acc_cc,acc_external,6.0,coffee,Café,False
+b8c8f41f-e610-43e1-8fdc-db74b0d4e10f,2024-07-05,acc_cc,acc_external,8.03,coffee,Café,False
+981231bb-2abb-469e-bf7f-014507841b53,2024-07-05,acc_cc,acc_external,78.43,internet,Internet service,True
+f100b218-e7eb-44ef-8a93-9802a09f1c4a,2024-07-06,acc_cc,acc_external,28.55,dining,Lunch out,False
+269ebab2-92aa-4385-ad9b-eaf0b2cbe1e1,2024-07-06,acc_cc,acc_external,32.26,personal_care,Pharmacy,False
+c3a47368-ec10-4eb7-8b31-0a80d5da477f,2024-07-07,acc_cc,acc_external,57.52,phone,Mobile phone plan,True
+ee395949-2249-4adc-a25e-ff9f86989d5e,2024-07-07,acc_cc,acc_external,7.65,coffee,Café,False
+1d39bac5-c3ec-4e0c-b61e-571d7e2edff6,2024-07-08,acc_cc,acc_external,117.62,groceries,Grocery shopping,True
+b5129f8a-9f99-4618-96b4-68ba55b5f34f,2024-07-08,acc_cc,acc_external,8.2,coffee,Coffee shop,False
+a784c746-92d6-4594-a70e-a60707e53a73,2024-07-09,acc_cc,acc_external,10.91,transport,Rideshare,False
+2cea4c65-9f88-44bc-9e90-da6fec062843,2024-07-10,acc_cc,acc_external,136.36,insurance,Home / tenant insurance,True
+8ed10945-0a53-41ad-bd87-88704adf3b8d,2024-07-11,acc_cc,acc_external,1.05,entertainment,Concert,False
+32cce770-d33f-4e58-86a8-3f15fc642ef1,2024-07-12,acc_cc,acc_external,47.05,subscriptions,Streaming & software,True
+5f19e94f-ba13-40cd-bb79-90553a7bd87b,2024-07-12,acc_cc,acc_external,3.35,transport,Rideshare,False
+55031e41-9fcc-4b73-8313-ef60426715a5,2024-07-13,acc_cc,acc_external,13.05,transport,Parking,False
+b82040c9-372f-4c55-ae0e-8ddf0c57f6da,2024-07-14,acc_cc,acc_external,7.29,coffee,Coffee & snack,False
+8c905811-35a7-41c6-86c6-f75f89cad586,2024-07-15,acc_cc,acc_external,14.81,transport,Rideshare,False
+80d662ee-6584-46cd-bb11-ece69175baa7,2024-07-15,acc_cc,acc_external,34.02,dining,Fast food,False
+72da251b-faaa-43cb-a745-0f9b09bb1689,2024-07-15,acc_cc,acc_external,52.33,gym,Gym membership,True
+fbedf6cf-73c1-4fff-8fb6-2ef705b197d9,2024-07-15,acc_income,acc_checking,4757.74,salary,Monthly salary deposit,True
+f5cec5f0-4280-4cd5-8b99-2c8732c70217,2024-07-15,acc_cc,acc_external,130.24,groceries,Grocery shopping,True
+cda3f58a-aa5f-46a6-bcd3-5931dc4f6e14,2024-07-16,acc_cc,acc_external,6.47,coffee,Café,False
+7639aaed-df64-4573-8e00-f3061965222e,2024-07-17,acc_cc,acc_external,7.29,coffee,Coffee shop,False
+31f69135-9a8c-4bdb-b165-65926fe21130,2024-07-19,acc_cc,acc_external,57.53,clothing,Shoes,False
+d1578405-c512-43c4-a8af-fd268aec81b3,2024-07-19,acc_cc,acc_external,50.23,personal_care,Pharmacy,False
+5e16415f-025d-4d5a-9e37-ff9b89939014,2024-07-20,acc_cc,acc_external,36.09,clothing,Shoes,False
+0a15b08c-ea93-43c7-af48-96486925e9e0,2024-07-20,acc_cc,acc_external,41.08,entertainment,Event tickets,False
+c6d53996-d3d4-45d1-a9de-25fddd29ddde,2024-07-20,acc_checking,acc_savings,570.93,savings_deposit,Monthly savings transfer,True
+b2b9bb54-f811-4507-9fe8-d59ec32ef7ef,2024-07-21,acc_cc,acc_external,38.08,dining,Brunch,False
+240c042a-13de-4ba8-b4ec-69f5f71fab69,2024-07-21,acc_cc,acc_external,10.05,transport,Rideshare,False
+941a0e3b-b978-42b6-a5da-fa10e7439a8e,2024-07-22,acc_cc,acc_external,121.96,groceries,Grocery shopping,True
+9ffe5508-4bf7-470f-8542-76d7599f2c7a,2024-07-22,acc_cc,acc_external,16.15,transport,Rideshare,False
+49a98b89-e510-4408-9270-d28149455a28,2024-07-23,acc_cc,acc_external,35.01,entertainment,Video game,False
+b214b624-105a-4a1e-b8dd-f9479703ed87,2024-07-23,acc_cc,acc_external,19.05,transport,Parking,False
+2db3d2db-28bb-418a-b3d1-7d48a2b65b8b,2024-07-24,acc_cc,acc_external,14.16,transport,Transit pass top-up,False
+02b87ef6-3bf7-45d0-ae90-4b1698ec7746,2024-07-25,acc_cc,acc_external,27.57,dining,Fast food,False
+b78edbf3-273f-4d7f-8693-f33025bc5adc,2024-07-25,acc_cc,acc_external,16.18,transport,Parking,False
+294fa78f-20f3-42e2-b3fe-974410a7dfe4,2024-07-26,acc_cc,acc_external,19.71,dining,Takeout,False
+88d040a4-a2a8-4930-916d-8d1c42a7bf15,2024-07-26,acc_cc,acc_external,7.89,coffee,Café,False
+2f08faf2-38d3-4f8d-82a0-6a2982333a2d,2024-07-26,acc_cc,acc_external,12.14,transport,Parking,False
+4c74e201-ae55-419a-92bc-17fd1badd754,2024-07-28,acc_cc,acc_external,9.14,coffee,Coffee & snack,False
+0a061e74-9964-4b36-b144-a4c5bbe6fe60,2024-07-28,acc_cc,acc_external,49.32,personal_care,Haircut,False
+7c4beb67-c92c-4492-b38a-90eb6d2e3d79,2024-07-28,acc_checking,acc_cc,3144.57,credit_card_payment,Credit card payment,True
+7067b9af-bae2-43c6-b75e-ae15d41952f9,2024-07-29,acc_cc,acc_external,18.61,transport,Parking,False
+0c43a31e-1733-4711-a7b9-a6d5f4e968a7,2024-07-30,acc_cc,acc_external,1375.31,medical,Specialist visit,False
+7f44d852-6675-402b-8e08-c6ff4d54781b,2024-07-31,acc_cc,acc_external,8.16,coffee,Café,False
+8c211fef-0578-472a-bb3b-77d0be3cbdd3,2024-08-01,acc_cc,acc_external,1489.7,rent,Monthly rent,True
+1045408a-39b2-4ce7-bab4-e8d6f6a319d5,2024-08-01,acc_cc,acc_external,107.98,groceries,Grocery shopping,True
+73319ee0-d831-470b-85b0-e81f6fb44aab,2024-08-02,acc_cc,acc_external,8.83,coffee,Coffee shop,False
+eec53da6-cc55-4d87-b06a-d9bdb03b0a71,2024-08-03,acc_cc,acc_external,6.33,coffee,Coffee & snack,False
+42b7c836-d4e5-477c-a7c4-ecb1ef6fbcf4,2024-08-03,acc_cc,acc_external,22.22,transport,Parking,False
+fba75411-fd6b-411e-9449-4f7fc8b36509,2024-08-03,acc_cc,acc_external,88.21,utilities,Electricity bill,True
+cbd9823a-5fad-41ed-8e8d-82478ad84a22,2024-08-03,acc_cc,acc_external,46.45,dining,Lunch out,False
+e1d07390-369b-465b-b459-871cbf2bf9b7,2024-08-04,acc_cc,acc_external,5.43,transport,Rideshare,False
+1b31b693-f976-47ce-8892-5498a9dfc698,2024-08-04,acc_cc,acc_external,39.38,personal_care,Personal care products,False
+7e414063-ea2a-49a4-ac3c-2a0052926eac,2024-08-05,acc_cc,acc_external,78.62,internet,Internet service,True
+d68676e4-eff3-4d4d-9604-73a4f7ef0a9a,2024-08-05,acc_cc,acc_external,9.68,coffee,Coffee shop,False
+50cc7007-e45b-4c30-938b-9c932c6540b6,2024-08-07,acc_cc,acc_external,57.66,phone,Mobile phone plan,True
+8783a3c7-0e8e-4e84-8595-6feed3b79775,2024-08-07,acc_cc,acc_external,7.43,coffee,Café,False
+ecfe3353-72d5-42c5-9094-c499d99ff6d9,2024-08-08,acc_cc,acc_external,124.93,groceries,Grocery shopping,True
+5883077d-9481-41ea-821c-9b4782effec1,2024-08-10,acc_cc,acc_external,134.0,insurance,Home / tenant insurance,True
+355c32df-9865-4899-bbc8-45632fb8b19b,2024-08-10,acc_cc,acc_external,12.8,transport,Parking,False
+4ea58984-4e66-4605-a7b3-e906f634002d,2024-08-10,acc_cc,acc_external,89.76,clothing,Online fashion,False
+676ad1ec-74be-4640-ba1f-0df350e8d189,2024-08-12,acc_cc,acc_external,44.02,subscriptions,Streaming & software,True
+7f564121-e588-4fce-947d-38d1f32eaf40,2024-08-14,acc_cc,acc_external,7.07,coffee,Coffee shop,False
+069f292e-2996-4a4c-972a-df35fdb62fe9,2024-08-15,acc_cc,acc_external,7.8,coffee,Coffee shop,False
+fc128af3-0dc3-49a5-bd8d-8f7ee313a30e,2024-08-15,acc_cc,acc_external,42.61,dining,Brunch,False
+9c1b16a4-0dc1-4bdf-8ee9-72a9a962f172,2024-08-15,acc_cc,acc_external,129.08,groceries,Grocery shopping,True
+f78ef96f-3b8f-4898-afb5-cf91786db743,2024-08-15,acc_income,acc_checking,4757.74,salary,Monthly salary deposit,True
+ad0ce1cc-f8a9-4e1a-95f6-b72814d16742,2024-08-15,acc_cc,acc_external,52.46,gym,Gym membership,True
+fb605db9-0d5e-4f50-a226-719a54399f0a,2024-08-16,acc_cc,acc_external,8.03,coffee,Coffee shop,False
+dcb04a4c-0519-4f83-8cee-f9d3262fbe3a,2024-08-17,acc_cc,acc_external,10.31,coffee,Coffee & snack,False
+3bf9a83a-7c48-43c3-aaf5-ef5e63854d22,2024-08-18,acc_cc,acc_external,18.88,transport,Rideshare,False
+39fc4e47-68ce-4821-a7fb-a86b71e1e009,2024-08-18,acc_cc,acc_external,21.55,personal_care,Personal care products,False
+9500e19d-d47f-4bb5-9bcc-cc7a68782a3c,2024-08-20,acc_checking,acc_savings,570.93,savings_deposit,Monthly savings transfer,True
+a3e4db21-63be-4623-95f8-b9e4a006b263,2024-08-22,acc_cc,acc_external,9.57,coffee,Café,False
+9bf86c32-2b3c-4acc-a13a-e676bc7b2cc7,2024-08-22,acc_cc,acc_external,123.06,groceries,Grocery shopping,True
+640ef507-917c-4f43-8aeb-800f3ba05fd6,2024-08-23,acc_cc,acc_external,8.08,coffee,Café,False
+c066802a-00d8-4cca-a77d-aa0a5c76ee40,2024-08-24,acc_cc,acc_external,36.25,dining,Brunch,False
+cc96d92a-fca0-4eec-8042-f736b7abb53a,2024-08-24,acc_cc,acc_external,10.94,transport,Rideshare,False
+304a8e0c-33b9-4194-b77c-986ea87878b3,2024-08-25,acc_cc,acc_external,8.23,coffee,Café,False
+11b174b6-e842-4b36-ad83-213bd20d42f1,2024-08-25,acc_cc,acc_external,12.52,transport,Transit pass top-up,False
+177990eb-667e-4c84-90f3-f491cf0a43b5,2024-08-28,acc_checking,acc_cc,4281.95,credit_card_payment,Credit card payment,True
+858d0588-6f0e-424b-bfcd-872ac64b636d,2024-08-30,acc_cc,acc_external,6.49,coffee,Coffee & snack,False
+39ab6226-c22b-4313-834a-82eb6ea9a9da,2024-09-01,acc_cc,acc_external,8.32,coffee,Café,False
+cc8fbebc-778b-4031-a142-b856efdeeb5e,2024-09-01,acc_cc,acc_external,113.94,groceries,Grocery shopping,True
+40b153fe-33de-4662-a2ea-cf645399dad6,2024-09-01,acc_cc,acc_external,1494.57,rent,Monthly rent,True
+92d6a63b-5d47-4654-9c41-7e929cf35b32,2024-09-02,acc_cc,acc_external,9.12,coffee,Coffee shop,False
+425b6bef-92d6-40dc-a7a5-5a7c03150818,2024-09-03,acc_cc,acc_external,105.45,utilities,Electricity bill,True
+b6430f7e-cfcf-4ddb-8d65-4f2e0cbddbf9,2024-09-03,acc_cc,acc_external,28.68,dining,Brunch,False
+360c31c8-f222-4ad3-b545-d6b21ebb1946,2024-09-05,acc_cc,acc_external,78.81,internet,Internet service,True
+5d241e4a-66f1-45f8-9e48-3305cd81f495,2024-09-05,acc_cc,acc_external,29.82,personal_care,Haircut,False
+c518e9ad-f9bb-4e92-8973-c5c013007ae1,2024-09-06,acc_cc,acc_external,7.15,coffee,Coffee shop,False
+0a6f1226-295b-443c-ab21-ce4bee6cd1db,2024-09-07,acc_cc,acc_external,57.81,phone,Mobile phone plan,True
+f684d81d-a197-4a1d-96af-fbe501ba0a03,2024-09-07,acc_cc,acc_external,17.86,transport,Transit pass top-up,False
+adc7efb3-b127-4764-9fa8-e9d00a815526,2024-09-08,acc_cc,acc_external,114.46,groceries,Grocery shopping,True
+833b2eeb-6884-42e7-b367-71c0b014727f,2024-09-09,acc_cc,acc_external,51.29,dining,Restaurant dinner,False
+22741050-e0fc-4ae1-af90-18d97feb2065,2024-09-09,acc_cc,acc_external,23.85,transport,Rideshare,False
+01df5b39-aa64-4865-8827-5b1811fd13d5,2024-09-10,acc_cc,acc_external,140.29,insurance,Home / tenant insurance,True
+667c9d37-1ec6-4ade-b715-c2ee750ca87a,2024-09-11,acc_cc,acc_external,8.69,coffee,Coffee shop,False
+f7370f59-d0c5-4917-9e2e-389cea3fa227,2024-09-11,acc_cc,acc_external,42.19,entertainment,Movie tickets,False
+22ebabb6-a405-4ed8-9204-a2d7cd1e1c72,2024-09-12,acc_cc,acc_external,14.84,transport,Rideshare,False
+03d233ca-ea8f-4535-aa7c-b8fc66c6ac95,2024-09-12,acc_cc,acc_external,49.09,subscriptions,Streaming & software,True
+fa039c1b-7205-4738-a999-6d627ba36bfb,2024-09-13,acc_cc,acc_external,14.96,transport,Parking,False
+0505933f-e96a-4ef6-b6a4-8406712ae3c1,2024-09-13,acc_cc,acc_external,8.79,entertainment,Movie tickets,False
+61a3c246-9b22-47bb-aca5-86707ecb0c62,2024-09-14,acc_cc,acc_external,4.57,coffee,Coffee shop,False
+f70a7537-77a0-4abd-9505-d18887dd4772,2024-09-14,acc_cc,acc_external,19.14,transport,Rideshare,False
+7ed7e36c-16e8-4296-8c11-50538043e35c,2024-09-15,acc_income,acc_checking,4757.74,salary,Monthly salary deposit,True
+f65e66ab-c7be-441a-8e77-406dc32c12eb,2024-09-15,acc_cc,acc_external,52.59,gym,Gym membership,True
+6480a658-0f07-490a-8234-bcfb97265178,2024-09-15,acc_cc,acc_external,118.74,groceries,Grocery shopping,True
+09789cee-679a-4933-b942-be1eebf51844,2024-09-15,acc_cc,acc_external,16.6,transport,Rideshare,False
+cc151168-005b-4f1c-96ee-444fbe3ee3a2,2024-09-17,acc_cc,acc_external,26.26,dining,Lunch out,False
+ce9e4e9d-bca3-42a5-bfff-940caeca52ec,2024-09-17,acc_cc,acc_external,11.68,coffee,Café,False
+b62b4b15-7f2d-4936-98fd-9d36916abad7,2024-09-17,acc_cc,acc_external,17.05,transport,Rideshare,False
+56a05335-7e9f-4f28-9be5-1045d8697bb7,2024-09-18,acc_cc,acc_external,6.75,coffee,Coffee shop,False
+be8042e0-0670-4398-b974-e73f5480bf8d,2024-09-18,acc_cc,acc_external,70.76,clothing,Online fashion,False
+9f551ab3-abf5-400c-84de-6353af84ffb7,2024-09-18,acc_cc,acc_external,21.23,entertainment,Movie tickets,False
+ee1c0cd9-0b0c-4ec4-a2eb-fdc0142e2d08,2024-09-18,acc_cc,acc_external,56.7,personal_care,Haircut,False
+076e4b73-6373-4433-86cc-291cf9505dea,2024-09-19,acc_cc,acc_external,29.85,dining,Lunch out,False
+0e666b9c-e90d-4000-a29b-1675c84c8088,2024-09-19,acc_cc,acc_external,6.68,coffee,Café,False
+6b87c1eb-bc49-49d6-81f4-a392e0bc3e51,2024-09-20,acc_checking,acc_savings,570.93,savings_deposit,Monthly savings transfer,True
+2a23ac50-cdae-4ba0-b5d0-0a176524d2a1,2024-09-21,acc_cc,acc_external,7.88,coffee,Café,False
+4aeaa53a-339d-4ee6-85f5-b1a2df23cd32,2024-09-22,acc_cc,acc_external,113.26,groceries,Grocery shopping,True
+3f432e14-60f2-442e-83ff-233b0f10a13b,2024-09-22,acc_cc,acc_external,17.76,dining,Takeout,False
+38a4bfe9-c013-4ecc-b1f5-7bd23fed3293,2024-09-23,acc_cc,acc_external,3.29,transport,Parking,False
+369c6953-b414-43c4-8e89-39858d73b508,2024-09-24,acc_cc,acc_external,12.15,transport,Transit pass top-up,False
+ee26b50b-1a75-4fe6-866b-fdaa09043717,2024-09-27,acc_cc,acc_external,7.75,coffee,Coffee shop,False
+85305eb5-0e65-4a0f-ad71-070e70583ebd,2024-09-28,acc_checking,acc_cc,3047.16,credit_card_payment,Credit card payment,True
+1d157eb9-d3e2-422d-a5a0-f59cd02a741d,2024-09-29,acc_cc,acc_external,7.66,coffee,Coffee & snack,False
+4f027ae1-7b08-40fc-b55e-d215c18c2fe7,2024-09-30,acc_cc,acc_external,6.51,coffee,Coffee & snack,False
+5b416c4f-c1c8-423c-b2a4-5e7a2b71e499,2024-10-01,acc_cc,acc_external,1499.47,rent,Monthly rent,True
+c5962f1d-d40f-4297-9ac3-1696ac1ddd02,2024-10-01,acc_cc,acc_external,121.49,groceries,Grocery shopping,True
+c44c038d-f2aa-4413-978e-5993bfa52ddd,2024-10-01,acc_cc,acc_external,47.85,dining,Restaurant dinner,False
+a70c4416-1b95-4fa7-b6f3-fe2f54758b47,2024-10-01,acc_cc,acc_external,14.58,transport,Parking,False
+1da46fba-688f-48b8-932c-f82f3824eb8e,2024-10-02,acc_cc,acc_external,6.67,coffee,Coffee shop,False
+62f210d1-66d1-4aea-b294-d781d25e0b96,2024-10-03,acc_cc,acc_external,100.13,utilities,Electricity bill,True
+a5d3e9c1-306f-4518-8037-b1e637887971,2024-10-03,acc_cc,acc_external,53.09,clothing,Shoes,False
+fd612bc8-efa1-4a8c-bc68-ca703e76ac7d,2024-10-04,acc_cc,acc_external,15.06,transport,Parking,False
+6ae3da82-3021-4fd3-b955-38703dc0aaf8,2024-10-04,acc_cc,acc_external,51.97,dining,Brunch,False
+f347229f-49fc-4158-91bd-1d4ad28259b4,2024-10-05,acc_cc,acc_external,79.01,internet,Internet service,True
+2b01af8f-eb87-40b1-827b-49d4d5f3e022,2024-10-05,acc_cc,acc_external,15.69,transport,Transit pass top-up,False
+270d2879-58d3-4445-9adf-fcf174885186,2024-10-05,acc_cc,acc_external,1017.47,medical,Physiotherapy,False
+0ff99799-2c1f-4c01-9486-8251c299a593,2024-10-07,acc_cc,acc_external,57.95,phone,Mobile phone plan,True
+84394063-acb9-4cd6-8e7e-933e1c008dc8,2024-10-07,acc_cc,acc_external,8.29,coffee,Coffee shop,False
+c58e0f4c-c02c-43ea-89f2-9c187e32702b,2024-10-08,acc_cc,acc_external,122.36,groceries,Grocery shopping,True
+9347a403-1f9c-4690-8eed-19a6083ffc63,2024-10-08,acc_cc,acc_external,14.18,transport,Parking,False
+3736ce81-8eb3-4bb3-b31a-165638402d0d,2024-10-09,acc_cc,acc_external,7.73,coffee,Coffee & snack,False
+8485e2a5-f1e1-4c20-b525-40b11fed2c9b,2024-10-09,acc_cc,acc_external,19.73,transport,Parking,False
+d9c35be7-9012-4fda-8312-3990f2008212,2024-10-09,acc_cc,acc_external,38.47,entertainment,Video game,False
+2c179af8-dfbc-4af5-bbb7-0e06e3bab7f1,2024-10-10,acc_cc,acc_external,138.34,insurance,Home / tenant insurance,True
+dc4b865a-95e3-4fda-ab4a-cda3b24189b8,2024-10-12,acc_cc,acc_external,45.24,subscriptions,Streaming & software,True
+ca08f9a3-a38c-4ce6-a9f9-807e74199b4d,2024-10-12,acc_cc,acc_external,39.0,dining,Brunch,False
+034ce798-10d2-4a04-9c1c-ba7f9681fd5f,2024-10-13,acc_cc,acc_external,60.15,dining,Fast food,False
+63855cf2-3894-484a-a359-a0af346d79bb,2024-10-15,acc_cc,acc_external,41.04,dining,Fast food,False
+7eab0e5b-11d4-4930-a277-b5da892437d2,2024-10-15,acc_cc,acc_external,118.44,groceries,Grocery shopping,True
+1be32e1a-1440-4129-afa0-01a4176a6b9b,2024-10-15,acc_cc,acc_external,52.72,gym,Gym membership,True
+398bd5be-a2de-4d41-b1e0-4df4406c5cba,2024-10-15,acc_income,acc_checking,4757.74,salary,Monthly salary deposit,True
+19d78e71-d155-443f-b325-250a343deb24,2024-10-19,acc_cc,acc_external,18.43,dining,Restaurant dinner,False
+d3ee6cfa-e3dd-4038-8d3d-b35090044ad4,2024-10-20,acc_cc,acc_external,4.91,coffee,Café,False
+0956b7ea-5c4f-4bc0-b78d-b877d9f7845f,2024-10-20,acc_checking,acc_savings,570.93,savings_deposit,Monthly savings transfer,True
+eecd5577-4058-4779-98bf-1f209a2d14ce,2024-10-22,acc_cc,acc_external,123.2,groceries,Grocery shopping,True
+540ace90-b989-40e6-b730-c0d69690fd8d,2024-10-22,acc_cc,acc_external,47.88,personal_care,Pharmacy,False
+5aaad641-65e6-4fb9-9384-7b29dbc9deaa,2024-10-24,acc_cc,acc_external,144.58,clothing,Shoes,False
+a16b8642-f2b5-47d6-9724-46cd79bb6429,2024-10-24,acc_cc,acc_external,19.57,dining,Restaurant dinner,False
+a9187b16-db38-4051-ace3-0fb758c85456,2024-10-27,acc_cc,acc_external,8.84,coffee,Café,False
+a62b4b42-56b4-435b-a499-8c04b920f467,2024-10-27,acc_cc,acc_external,13.54,transport,Parking,False
+2033ac3c-928b-4bef-a7c1-98158a93c885,2024-10-28,acc_cc,acc_external,6.31,coffee,Café,False
+12d83409-5b88-455c-b57a-4f773635fb7e,2024-10-28,acc_checking,acc_cc,4187.55,credit_card_payment,Credit card payment,True
+0d9cbb37-ba51-4f54-812f-3eac16e80994,2024-10-31,acc_cc,acc_external,11.85,transport,Rideshare,False
+5617940c-57af-416c-b2b5-189a2767d98d,2024-11-01,acc_cc,acc_external,1504.37,rent,Monthly rent,True
+7dd94b5b-2b27-4ead-ab0a-3e89a6f64b3a,2024-11-01,acc_cc,acc_external,119.19,groceries,Grocery shopping,True
+7e3786e1-cf1a-4325-badb-cacb45fac3cf,2024-11-01,acc_cc,acc_external,10.87,transport,Rideshare,False
+b0fff701-79c4-4b27-9000-c5fcf543b731,2024-11-02,acc_cc,acc_external,12.57,entertainment,Concert,False
+36e307b4-7ea2-497a-8ebd-903f9bc72306,2024-11-02,acc_cc,acc_external,8.54,coffee,Coffee & snack,False
+2702c46f-ac66-42ae-8842-749d4b30b908,2024-11-03,acc_cc,acc_external,99.23,utilities,Electricity bill,True
+aacf2b88-0cb4-45f8-a567-a6d2f025331d,2024-11-03,acc_cc,acc_external,83.08,clothing,Online fashion,False
+f1485a2b-b935-479a-b688-6dbfc3c13b2f,2024-11-05,acc_cc,acc_external,79.2,internet,Internet service,True
+0a4b0e50-5f41-47d2-bec8-42cfdef3e405,2024-11-05,acc_cc,acc_external,7.33,transport,Parking,False
+e06380c4-ae17-4d9d-85ff-4bcca8f702e5,2024-11-06,acc_cc,acc_external,10.9,coffee,Coffee shop,False
+f84e2659-43d2-4334-bb20-48398ec771a6,2024-11-07,acc_cc,acc_external,58.09,phone,Mobile phone plan,True
+7ef5d886-ef0e-4373-b292-d3a3dc8a89c4,2024-11-08,acc_cc,acc_external,122.1,groceries,Grocery shopping,True
+39f2f466-c5d9-48b7-ad11-a9e0ba03eed4,2024-11-10,acc_cc,acc_external,135.52,insurance,Home / tenant insurance,True
+eb269aa8-1e3c-4eb0-addf-694da225a0c1,2024-11-12,acc_cc,acc_external,49.1,subscriptions,Streaming & software,True
+acc2fa54-c057-444e-b7c6-416bd1c469bd,2024-11-12,acc_cc,acc_external,9.23,transport,Transit pass top-up,False
+60d99862-e5b4-46ed-9664-f362c115ac5c,2024-11-13,acc_cc,acc_external,28.02,dining,Fast food,False
+7fee3313-bdc7-41ca-88f3-12baae5186d9,2024-11-13,acc_cc,acc_external,5.44,coffee,Café,False
+77bbfb46-c389-4c2f-b90c-728cbb8a7838,2024-11-13,acc_cc,acc_external,13.03,transport,Parking,False
+7a928046-ffb5-4469-8713-8212460e358c,2024-11-14,acc_cc,acc_external,12.97,transport,Transit pass top-up,False
+4bfc96ea-2878-45d6-b7d6-0b2f10dfd303,2024-11-15,acc_cc,acc_external,45.35,dining,Lunch out,False
+ba9694cb-f69b-406b-ba42-cc57f561b771,2024-11-15,acc_cc,acc_external,112.22,groceries,Grocery shopping,True
+6b0158bb-3ab9-4d47-83a2-af54497da140,2024-11-15,acc_income,acc_checking,4757.74,salary,Monthly salary deposit,True
+9dff4101-7ee1-4a18-a151-4b24a0ce73a9,2024-11-15,acc_cc,acc_external,52.85,gym,Gym membership,True
+e04c3596-f5c3-4fc2-9d47-e8f45bd72bc4,2024-11-16,acc_cc,acc_external,9.62,coffee,Coffee shop,False
+afb3f693-8404-4c5b-921c-319c7c2eccd1,2024-11-16,acc_cc,acc_external,16.59,transport,Parking,False
+6fa41156-656a-4623-9bcb-bee3538a465c,2024-11-17,acc_cc,acc_external,5.24,coffee,Coffee & snack,False
+cdd3efb6-49f8-4acb-8927-96e669f92b8f,2024-11-17,acc_cc,acc_external,17.48,transport,Transit pass top-up,False
+6048bbb0-e23f-474c-a1ea-c1ea7cb95b76,2024-11-19,acc_cc,acc_external,30.51,dining,Brunch,False
+c49c35fe-230b-41c3-af13-2f398851d6bd,2024-11-19,acc_cc,acc_external,5.04,coffee,Coffee shop,False
+4a7c18e6-1511-4fec-8b6d-e78d865f19d4,2024-11-20,acc_cc,acc_external,39.32,dining,Brunch,False
+753adecf-df49-4ab8-8be3-1e63919f8f1f,2024-11-20,acc_cc,acc_external,6.48,coffee,Café,False
+42ed197e-e041-4dd6-b0dd-39a727536b8a,2024-11-20,acc_cc,acc_external,63.2,clothing,Online fashion,False
+ae95a1e5-4098-40a0-bf02-076817f29b99,2024-11-20,acc_checking,acc_savings,570.93,savings_deposit,Monthly savings transfer,True
+1ebeeaab-dd5a-4a48-8d13-5eb3aa7708c0,2024-11-22,acc_cc,acc_external,113.04,groceries,Grocery shopping,True
+efa05180-41bd-4c57-b14e-81b62d76c94a,2024-11-25,acc_cc,acc_external,17.37,transport,Parking,False
+f7faa9b1-0995-454e-a7f3-6c0555ab9b93,2024-11-27,acc_cc,acc_external,4.37,coffee,Coffee shop,False
+2728b50e-e28a-4486-8a52-a24950116a75,2024-11-27,acc_cc,acc_external,6.27,transport,Transit pass top-up,False
+0a9265b0-2f49-4999-be55-c5f141f554f3,2024-11-28,acc_checking,acc_cc,2993.77,credit_card_payment,Credit card payment,True
+28a4e29e-cafd-40c2-9059-fa747bbc83c4,2024-11-28,acc_cc,acc_external,68.19,personal_care,Personal care products,False
+40f76b72-3a19-4a3c-9c87-cff51e615561,2024-11-29,acc_cc,acc_external,14.72,dining,Restaurant dinner,False
+c1f2f6fe-b374-43e5-abd6-dc18c0dfdf92,2024-11-29,acc_cc,acc_external,7.61,transport,Transit pass top-up,False
+0b212cfc-a36a-4fca-8c7a-255f55135bed,2024-11-30,acc_cc,acc_external,7.68,coffee,Café,False
+d7adf076-d615-4111-ad2c-3011a4a71b17,2024-12-01,acc_cc,acc_external,1509.3,rent,Monthly rent,True
+713b7297-7948-4445-a6f5-2771517fe845,2024-12-01,acc_cc,acc_external,143.06,groceries,Grocery shopping,True
+eb15175b-159e-4a0b-947a-38b578a9229c,2024-12-02,acc_cc,acc_external,62.8,dining,Brunch,False
+b83f38bb-0d89-4a70-ba89-4ef8ad5d35e4,2024-12-02,acc_cc,acc_external,1.42,coffee,Coffee shop,False
+18d98048-fd94-4d2e-a6d9-f16098c92f43,2024-12-03,acc_cc,acc_external,107.17,utilities,Electricity bill,True
+c4208f39-3ab3-4d95-a325-1ad1d31c77d9,2024-12-03,acc_cc,acc_external,19.38,clothing,Online fashion,False
+733ed7ca-3bcc-4d10-bf66-dabd91c0bfd0,2024-12-04,acc_cc,acc_external,9.88,transport,Rideshare,False
+53aa7f50-a70d-425b-b8ac-b7bc31678866,2024-12-05,acc_cc,acc_external,79.4,internet,Internet service,True
+0c3a0e21-8484-46af-a211-dee3bb2a6a59,2024-12-06,acc_cc,acc_external,4.85,coffee,Coffee shop,False
+d17ba8d7-7318-4657-9b6a-9a94e38924c1,2024-12-06,acc_cc,acc_external,18.59,transport,Transit pass top-up,False
+5c70fd7b-cac4-437a-b132-7bf6bba4b479,2024-12-06,acc_cc,acc_external,18.92,entertainment,Video game,False
+b54f2cb0-c5a7-47ed-aec6-447172f78ee6,2024-12-07,acc_cc,acc_external,8.62,coffee,Coffee shop,False
+1a4cf3c1-347a-4bf7-ba47-a3e9abe86588,2024-12-07,acc_cc,acc_external,58.23,phone,Mobile phone plan,True
+7bfbed07-5bab-40e0-9b90-2f994d0e7a2e,2024-12-08,acc_cc,acc_external,131.01,groceries,Grocery shopping,True
+1bd825d9-34f7-4581-99f8-00af2354c148,2024-12-08,acc_cc,acc_external,55.64,personal_care,Pharmacy,False
+95945a64-0e78-4f3f-8372-41781f2f2234,2024-12-09,acc_cc,acc_external,4.6,coffee,Café,False
+45ee3e78-1e0c-4f36-bc47-534c120cec8a,2024-12-10,acc_cc,acc_external,138.26,insurance,Home / tenant insurance,True
+4af31291-0464-4422-b1bb-c0c3b4bc3c4c,2024-12-10,acc_cc,acc_external,7.21,coffee,Café,False
+c0882962-4647-4ef9-a662-a0edd0faf8e3,2024-12-11,acc_cc,acc_external,28.88,dining,Brunch,False
+ef72e6da-9083-4619-b291-ec18bb74ca2b,2024-12-11,acc_cc,acc_external,8.53,coffee,Café,False
+67a80a75-cd52-437b-b699-7b50ac9ef48e,2024-12-11,acc_cc,acc_external,50.39,personal_care,Haircut,False
+5c6bd1b1-00a7-492c-b3a1-a1a8272558c2,2024-12-12,acc_cc,acc_external,48.71,subscriptions,Streaming & software,True
+ec486f44-92d4-4ea9-bf3e-68b9538a73c6,2024-12-12,acc_cc,acc_external,8.98,coffee,Café,False
+a4a0b347-69df-4309-be98-f036defd15fb,2024-12-12,acc_cc,acc_external,37.01,personal_care,Haircut,False
+2ef0aeba-10e9-47de-b64e-098132b8a0aa,2024-12-14,acc_cc,acc_external,12.51,transport,Parking,False
+1113a6ad-71e7-4fcc-9bd6-d2e1a4b89ce0,2024-12-15,acc_cc,acc_external,125.31,clothing,Online fashion,False
+0d19a409-9eb8-4aca-b249-39817cbe1dc8,2024-12-15,acc_cc,acc_external,75.39,dining,Fast food,False
+eabce918-b1ed-40e3-a4b8-5369690434b8,2024-12-15,acc_cc,acc_external,52.98,gym,Gym membership,True
+e1d7cf34-c91b-4087-a9bf-ec0dcb6ba607,2024-12-15,acc_cc,acc_external,143.02,groceries,Grocery shopping,True
+565e887d-81c6-4975-a0e3-f2cdc161adfe,2024-12-17,acc_cc,acc_external,58.45,dining,Lunch out,False
+3b9cb14c-6e9c-4f51-bf66-2fe7ba1dbb5a,2024-12-18,acc_cc,acc_external,7.13,coffee,Coffee shop,False
+3e864bc9-dc0d-4a79-aeac-a344f5667568,2024-12-19,acc_cc,acc_external,7.41,coffee,Café,False
+70b8f88f-eb8e-49d1-90fd-ff363de3a2ae,2024-12-19,acc_cc,acc_external,149.19,clothing,Online fashion,False
+9260056d-406b-48b5-8dcf-b620a29574ee,2024-12-20,acc_cc,acc_external,9.76,coffee,Café,False
+24c03902-11c0-42fa-9649-8d891f2faebf,2024-12-20,acc_checking,acc_savings,646.6,savings_deposit,Monthly savings transfer,True
+b2e499cc-7f3f-4122-866c-c97b2371418e,2024-12-21,acc_cc,acc_external,40.95,dining,Takeout,False
+80faafc7-2a35-4977-9358-0c7d8b3027e3,2024-12-21,acc_cc,acc_external,3.94,coffee,Coffee & snack,False
+a5762c41-1eba-4a0c-b3b9-7b91251c99e2,2024-12-21,acc_cc,acc_external,30.83,entertainment,Concert,False
+e4f846a2-aead-4017-8aed-ed90d793d09d,2024-12-22,acc_cc,acc_external,139.92,groceries,Grocery shopping,True
+65c963fc-c3d4-4886-a448-8348c2994ad3,2024-12-22,acc_cc,acc_external,7.26,coffee,Coffee & snack,False
+db34d490-38f6-4f40-af53-aeb50e1af5c0,2024-12-23,acc_cc,acc_external,251.53,car_repair,Tyre replacement,False
+712d2c25-50ab-45c5-bd56-a488a1997b69,2024-12-23,acc_cc,acc_external,1.06,entertainment,Concert,False
+56e7d739-a796-4591-9f7b-9038be78ef9e,2024-12-24,acc_cc,acc_external,24.63,entertainment,Video game,False
+ff5b1953-cf5c-4387-8219-48dfd6ed1c39,2024-12-25,acc_cc,acc_external,9.81,transport,Parking,False
+c4567932-d090-46fc-a24c-a3b8726341d7,2024-12-26,acc_cc,acc_external,13.38,transport,Transit pass top-up,False
+36a669db-48e3-4834-81af-e28a5924d2bd,2024-12-27,acc_cc,acc_external,111.87,clothing,Shoes,False
+94db5673-28bb-4588-aa13-97308cbd72e1,2024-12-28,acc_checking,acc_cc,3867.18,credit_card_payment,Credit card payment,True

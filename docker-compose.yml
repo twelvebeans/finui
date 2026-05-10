@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:18
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      POSTGRES_USER: finui
+      POSTGRES_PASSWORD: finui
+      POSTGRES_DB: finui
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/18/docker
+      - ./docker/init:/docker-entrypoint-initdb.d
+      - ./docker/seed:/docker-seed
+
+volumes:
+  postgres_data:
