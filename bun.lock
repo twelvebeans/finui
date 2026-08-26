@@ -5,7 +5,6 @@
     "": {
       "name": "finui",
       "dependencies": {
-        "@solar-icons/vue": "^1.2.0",
         "hono": "^4.12.18",
         "pinia": "^3.0.4",
         "postgres": "^3.4.9",
@@ -118,8 +117,6 @@
     "@rolldown/binding-win32-x64-msvc": ["@rolldown/binding-win32-x64-msvc@1.0.0-rc.18", "", { "os": "win32", "cpu": "x64" }, "sha512-7H+3yqGgmnlDTRRhw/xpYY9J1kf4GC681nVc4GqKhExZTDrVVrV2tsOR9kso0fvgBdcTCcQShx4SLLoHgaLwhg=="],
 
     "@rolldown/pluginutils": ["@rolldown/pluginutils@1.0.0-rc.13", "", {}, "sha512-3ngTAv6F/Py35BsYbeeLeecvhMKdsKm4AoOETVhAA+Qc8nrA2I0kF7oa93mE9qnIurngOSpMnQ0x2nQY2FPviA=="],
-
-    "@solar-icons/vue": ["@solar-icons/vue@1.2.0", "", { "peerDependencies": { "vue": ">=3.0.0" } }, "sha512-9K7ZMYSivk/prxk14x6/kCT1/HJYZmqgsRvgjYB1UUwgubAIWZHZTWzZ2swqWICHXJGWwQonO2C6kkKQKwwhkQ=="],
 
     "@tailwindcss/node": ["@tailwindcss/node@4.3.0", "", { "dependencies": { "@jridgewell/remapping": "^2.3.5", "enhanced-resolve": "^5.21.0", "jiti": "^2.6.1", "lightningcss": "1.32.0", "magic-string": "^0.30.21", "source-map-js": "^1.2.1", "tailwindcss": "4.3.0" } }, "sha512-aFb4gUhFOgdh9AXo4IzBEOzBkkAxm9VigwDJnMIYv3lcfXCJVesNfbEaBl4BNgVRyid92AmdviqwBUBRKSeY3g=="],
 

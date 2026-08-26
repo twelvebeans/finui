@@ -159,7 +159,7 @@ import {
     Card,
     BillList,
     HamburgerMenu,
-} from "@solar-icons/vue";
+} from "./components/icons";
 import { useAppStore } from "./stores/app";
 import { useAccountsStore } from "./stores/accounts";
 import { useTransactionsStore } from "./stores/transactions";

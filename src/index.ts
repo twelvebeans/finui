@@ -46,10 +46,10 @@ app.get("/api/accounts", async (c) => {
     return c.json(rows);
 });
 
-app.use("/*", serveStatic({ root: "./public" }));
+app.use("/*", serveStatic({ root: "./dist" }));
 
 app.get("/*", async () => {
-    const file = Bun.file("public/index.html");
+    const file = Bun.file("dist/index.html");
     return new Response(file);
 });
 

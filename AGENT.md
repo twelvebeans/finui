@@ -17,7 +17,8 @@ Context for coding agents working on this Bun/Vue project. Read this before chan
 - Backend: Bun + [Hono](https://hono.dev) in `src/index.ts`
 - Frontend: Vue 3 + Vue Router + Pinia in `src/frontend/`
 - Styling: Tailwind CSS v4 + DaisyUI v5 in `src/frontend/main.css`
-- Build tool: Vite (`vite.config.ts`)
+- Icons: local Vue render components in `src/frontend/components/icons.ts`
+- Build tool: Vite (`vite.config.ts`), output to `dist/`
 - Linting: ESLint flat config (`eslint.config.mjs`)
 - Database: Postgres 18 via Docker Compose
 - DB client: `postgres` (`postgres.js`)
@@ -29,7 +30,7 @@ Context for coding agents working on this Bun/Vue project. Read this before chan
 - `mise.lock` — resolved mise tool versions; update with `mise lock`
 - `eslint.config.mjs` — ESLint flat config
 - `package.json` — Bun scripts and dependencies
-- `src/index.ts` — Hono server, API routes, static frontend serving
+- `src/index.ts` — Hono server, API routes, static `dist/` serving
 - `src/frontend/router.ts` — frontend routes
 - `src/frontend/stores/` — Pinia stores and API fetches
 - `src/frontend/pages/` — route pages
@@ -45,7 +46,7 @@ Context for coding agents working on this Bun/Vue project. Read this before chan
 mise install             # install pinned tools
 mise run install         # install deps
 mise run dev             # Vite :5173 + Hono :3001
-mise run build           # build frontend to public/
+mise run build           # build frontend to dist/
 mise run lint            # ESLint
 mise run start           # build, then serve app with Hono on :3001
 mise run db-up           # docker compose up -d
@@ -91,6 +92,7 @@ mise run db-up
 - Use relative API paths (`/api/...`) from the frontend; Vite proxies them to `http://localhost:3001`.
 - Keep Hono route SQL parameterized with `postgres` template literals.
 - Keep user-visible amounts/date formatting in `src/frontend/utils/format.ts` unless a feature needs otherwise.
+- Keep app icons local unless adding an icon package is worth the bundle cost.
 - When adding dependencies, use `mise exec -- bun add <pkg>` or `mise exec -- bun add -d <pkg>`; commit the updated `bun.lock`.
 - When changing tool versions in `mise.toml`, run `mise lock` and commit the updated `mise.lock`.
 - Never edit `mise.lock` by hand.

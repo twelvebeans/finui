@@ -7,7 +7,6 @@
         "lint": "eslint . --max-warnings=0"
     },
     "dependencies": {
-        "@solar-icons/vue": "^1.2.0",
         "hono": "^4.12.18",
         "pinia": "^3.0.4",
         "postgres": "^3.4.9",
