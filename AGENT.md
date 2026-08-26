@@ -18,13 +18,16 @@ Context for coding agents working on this Bun/Vue project. Read this before chan
 - Frontend: Vue 3 + Vue Router + Pinia in `src/frontend/`
 - Styling: Tailwind CSS v4 + DaisyUI v5 in `src/frontend/main.css`
 - Build tool: Vite (`vite.config.ts`)
+- Linting: ESLint flat config (`eslint.config.mjs`)
 - Database: Postgres 18 via Docker Compose
 - DB client: `postgres` (`postgres.js`)
-- Lockfiles: `bun.lock` and `mise.lock` if present; do not edit by hand
+- Lockfiles: `bun.lock` and `mise.lock`; do not edit by hand
 
 ## Important files
 
 - `mise.toml` — pinned tools and project tasks, including Docker commands
+- `mise.lock` — resolved mise tool versions; update with `mise lock`
+- `eslint.config.mjs` — ESLint flat config
 - `package.json` — Bun scripts and dependencies
 - `src/index.ts` — Hono server, API routes, static frontend serving
 - `src/frontend/router.ts` — frontend routes
@@ -43,14 +46,15 @@ mise install             # install pinned tools
 mise run install         # install deps
 mise run dev             # Vite :5173 + Hono :3001
 mise run build           # build frontend to public/
+mise run lint            # ESLint
 mise run start           # build, then serve app with Hono on :3001
 mise run db-up           # docker compose up -d
 mise run db-down         # docker compose down
 mise run db-psql         # docker exec psql in the DB container
-mise run check           # current DoD: build
+mise run check           # lint, then build
 ```
 
-No test or lint script is currently configured. Before finishing, run at least:
+No test script is currently configured. Before finishing, run:
 
 ```sh
 mise run check
@@ -82,6 +86,7 @@ mise run db-up
 ## Code conventions
 
 - Keep TypeScript strict-friendly.
+- Fix ESLint errors before finishing; do not lower rules to hide project issues.
 - Use Pinia stores for shared frontend state and API calls.
 - Use relative API paths (`/api/...`) from the frontend; Vite proxies them to `http://localhost:3001`.
 - Keep Hono route SQL parameterized with `postgres` template literals.

@@ -37,7 +37,9 @@ finui/
 │   └── seed/
 │       └── finsynth_transactions.csv  # finsynth output goes here
 ├── docker-compose.yml
+├── eslint.config.mjs
 ├── mise.toml
+├── mise.lock
 ├── vite.config.ts
 ├── tsconfig.json
 └── package.json
@@ -47,7 +49,7 @@ finui/
 
 ### 1. Install tools and dependencies
 
-This project is managed by [mise](https://mise.jdx.dev/). It installs the pinned Bun version from `mise.toml`.
+This project is managed by [mise](https://mise.jdx.dev/). It installs the Bun version pinned in `mise.toml` and `mise.lock`.
 
 ```bash
 mise install
@@ -97,11 +99,12 @@ mise run db-up
 | `mise run install` | Installs Bun dependencies                                                            |
 | `mise run dev`     | Starts Vite (`:5173`) and Hono (`:3001`) in parallel. Vite proxies `/api/*` to Hono. |
 | `mise run build`   | Builds the Vue app into `public/`                                                    |
+| `mise run lint`    | Runs ESLint                                                                          |
 | `mise run start`   | Builds then serves everything from Hono on `:3001`                                   |
 | `mise run db-up`   | Starts Postgres with Docker Compose                                                  |
 | `mise run db-down` | Stops Postgres with Docker Compose                                                   |
 | `mise run db-psql` | Opens psql with `docker exec`                                                        |
-| `mise run check`   | Runs the current Definition of Done (`bun run build`)                                |
+| `mise run check`   | Runs the current Definition of Done: lint, then build                                |
 
 During development, open `http://localhost:5173`. The Hono server on `:3001` only matters for `mise run start`.
 

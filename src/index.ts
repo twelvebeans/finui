@@ -48,7 +48,7 @@ app.get("/api/accounts", async (c) => {
 
 app.use("/*", serveStatic({ root: "./public" }));
 
-app.get("/*", async (c) => {
+app.get("/*", async () => {
     const file = Bun.file("public/index.html");
     return new Response(file);
 });
