@@ -1,0 +1,12 @@
+model Transaction {
+    id            Uuid    @id
+    date          DateString
+    fromAccountId String  @map("from_account_id")
+    toAccountId   String  @map("to_account_id")
+    amount        Numeric(12, 2)
+    category      String?
+    description   String?
+    isRecurring   Boolean? @map("is_recurring")
+
+    @@map("transactions")
+}

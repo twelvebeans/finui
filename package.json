@@ -5,12 +5,19 @@
         "build": "vite build",
         "start": "bun run build && bun run src/index.ts",
         "lint": "eslint . --max-warnings=0",
-        "test": "vitest run"
+        "test": "vitest run",
+        "typecheck": "tsc --noEmit",
+        "contract:emit": "prisma contract emit",
+        "db:verify": "prisma db verify",
+        "migration:plan": "prisma migration plan",
+        "db:migrate": "prisma db migrate"
     },
     "dependencies": {
+        "@js-temporal/polyfill": "^0.5.1",
+        "@prisma/orm-postgres": "8.0.0-rc.8",
+        "dotenv": "^17.4.2",
         "hono": "^4.12.18",
         "pinia": "^3.0.4",
-        "postgres": "^3.4.9",
         "vue": "^3.5.34",
         "vue-router": "^5.0.6"
     },
@@ -24,6 +31,7 @@
         "eslint": "^10.9.1",
         "eslint-plugin-vue": "^10.10.0",
         "globals": "^17.11.0",
+        "prisma": "8.0.0-rc.12",
         "tailwindcss": "^4.3.0",
         "typescript": "^5",
         "typescript-eslint": "^8.68.0",

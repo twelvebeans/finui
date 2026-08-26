@@ -16,11 +16,29 @@ run = "bun run lint"
 [tasks.test]
 run = "bun run test"
 
+[tasks.typecheck]
+run = "bun run typecheck"
+
 [tasks.start]
 run = "bun run start"
 
 [tasks.db-up]
 run = "docker compose up -d"
+
+[tasks.contract-emit]
+run = "bunx prisma contract emit"
+
+[tasks.db-init]
+run = "bunx prisma db init"
+
+[tasks.db-verify]
+run = "bunx prisma db verify"
+
+[tasks.db-migrate]
+run = "bunx prisma db migrate"
+
+[tasks.db-seed]
+run = "docker exec -i finui-db-1 psql -U finui -d finui -f /docker-seed.sql"
 
 [tasks.db-down]
 run = "docker compose down"
@@ -29,4 +47,4 @@ run = "docker compose down"
 run = "docker exec -it finui-db-1 psql -U finui -d finui"
 
 [tasks.check]
-run = ["bun run lint", "bun run test", "bun run build"]
+run = ["bun run lint", "bun run typecheck", "bun run test", "bun run build"]

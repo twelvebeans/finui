@@ -22,7 +22,7 @@ Context for coding agents working on this Bun/Vue project. Read this before chan
 - Linting: ESLint flat config (`eslint.config.mjs`)
 - Tests: Vitest in `tests/`
 - Database: Postgres 18 via Docker Compose
-- DB client: `postgres` (`postgres.js`)
+- DB client: Prisma ORM 8 (`@prisma/orm-postgres`)
 - Lockfiles: `bun.lock` and `mise.lock`; do not edit by hand
 
 ## Important files
@@ -38,8 +38,9 @@ Context for coding agents working on this Bun/Vue project. Read this before chan
 - `src/frontend/pages/` — route pages
 - `tests/` — Vitest tests for API, stores, and formatters
 - `docker-compose.yml` — Postgres service
-- `docker/init/01_schema.sql` — schema
-- `docker/init/02_seed.sql` — seed loader
+- `prisma/contract.prisma` — Prisma 8 data contract
+- `migrations/` — Prisma 8 schema migrations
+- `docker/seed.sql` — CSV seed loader
 - `docker/seed/finsynth_transactions.csv` — transaction seed CSV
 - `.env` — local DB settings; do not commit secrets
 
@@ -52,10 +53,14 @@ mise run dev             # Vite :5173 + Hono :3001
 mise run build           # build frontend to dist/
 mise run lint            # ESLint
 mise run test            # Vitest
+mise run typecheck       # TypeScript compiler
 mise run start           # build, then serve app with Hono on :3001
 mise run db-up           # docker compose up -d
 mise run db-down         # docker compose down
 mise run db-psql         # docker exec psql in the DB container
+mise run db-migrate      # apply Prisma migrations
+mise run db-seed         # load the CSV seed
+mise run db-verify       # verify the database contract
 mise run check           # lint, test, then build
 ```
 
@@ -79,7 +84,7 @@ DATABASE_URL=postgresql://finui:finui@localhost:5432/finui
 ## Database notes
 
 - Start DB with `mise run db-up` before calling API routes.
-- Postgres loads files in `docker/init/` only when the data volume is first created.
+- Postgres schema changes are managed by Prisma migrations; seed data is loaded explicitly.
 - To reload seed data from scratch:
 
 ```sh
@@ -95,7 +100,7 @@ mise run db-up
 - Add or update Vitest coverage for changed behavior.
 - Use Pinia stores for shared frontend state and API calls.
 - Use relative API paths (`/api/...`) from the frontend; Vite proxies them to `http://localhost:3001`.
-- Keep Hono route SQL parameterized with `postgres` template literals.
+- Keep database access behind the `Db` interface and use Prisma's typed ORM surfaces.
 - Keep user-visible amounts/date formatting in `src/frontend/utils/format.ts` unless a feature needs otherwise.
 - Keep app icons local unless adding an icon package is worth the bundle cost.
 - When adding dependencies, use `mise exec -- bun add <pkg>` or `mise exec -- bun add -d <pkg>`; commit the updated `bun.lock`.

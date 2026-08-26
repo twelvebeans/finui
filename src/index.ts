@@ -1,9 +1,8 @@
 import { serveStatic } from "hono/bun";
-import postgres from "postgres";
 import { createApp, createDb } from "./server";
+import { db } from "./prisma/db";
 
-const sql = postgres(process.env.DATABASE_URL!);
-const app = createApp(createDb(sql));
+const app = createApp(createDb(db));
 
 app.use("/*", serveStatic({ root: "./dist" }));
 

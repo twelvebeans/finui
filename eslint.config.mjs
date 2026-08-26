@@ -5,7 +5,7 @@ import vue from "eslint-plugin-vue";
 
 export default [
     {
-        ignores: ["dist/**", "public/**", "node_modules/**"],
+        ignores: ["dist/**", "public/**", "node_modules/**", "generated/**", "migrations/snapshots/**"],
     },
     js.configs.recommended,
     ...tseslint.configs.recommended,
