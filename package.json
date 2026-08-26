@@ -4,7 +4,8 @@
         "dev": "concurrently \"vite\" \"bun run --hot src/index.ts\"",
         "build": "vite build",
         "start": "bun run build && bun run src/index.ts",
-        "lint": "eslint . --max-warnings=0"
+        "lint": "eslint . --max-warnings=0",
+        "test": "vitest run"
     },
     "dependencies": {
         "hono": "^4.12.18",
@@ -27,6 +28,7 @@
         "typescript": "^5",
         "typescript-eslint": "^8.68.0",
         "vite": "^8.0.11",
+        "vitest": "^4.1.11",
         "vue-eslint-parser": "^10.4.1"
     }
 }

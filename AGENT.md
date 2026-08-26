@@ -14,12 +14,13 @@ Context for coding agents working on this Bun/Vue project. Read this before chan
 
 - Toolchain/task runner: [mise](https://mise.jdx.dev/) (`mise.toml`)
 - Runtime/package manager: [Bun](https://bun.sh), pinned by mise
-- Backend: Bun + [Hono](https://hono.dev) in `src/index.ts`
+- Backend: Bun + [Hono](https://hono.dev): `src/index.ts` entrypoint, `src/server.ts` app/DB adapter
 - Frontend: Vue 3 + Vue Router + Pinia in `src/frontend/`
 - Styling: Tailwind CSS v4 + DaisyUI v5 in `src/frontend/main.css`
 - Icons: local Vue render components in `src/frontend/components/icons.ts`
 - Build tool: Vite (`vite.config.ts`), output to `dist/`
 - Linting: ESLint flat config (`eslint.config.mjs`)
+- Tests: Vitest in `tests/`
 - Database: Postgres 18 via Docker Compose
 - DB client: `postgres` (`postgres.js`)
 - Lockfiles: `bun.lock` and `mise.lock`; do not edit by hand
@@ -30,10 +31,12 @@ Context for coding agents working on this Bun/Vue project. Read this before chan
 - `mise.lock` — resolved mise tool versions; update with `mise lock`
 - `eslint.config.mjs` — ESLint flat config
 - `package.json` — Bun scripts and dependencies
-- `src/index.ts` — Hono server, API routes, static `dist/` serving
+- `src/index.ts` — Bun entrypoint, DB wiring, static `dist/` serving
+- `src/server.ts` — Hono app, API routes, DB adapter factory
 - `src/frontend/router.ts` — frontend routes
 - `src/frontend/stores/` — Pinia stores and API fetches
 - `src/frontend/pages/` — route pages
+- `tests/` — Vitest tests for API, stores, and formatters
 - `docker-compose.yml` — Postgres service
 - `docker/init/01_schema.sql` — schema
 - `docker/init/02_seed.sql` — seed loader
@@ -48,14 +51,15 @@ mise run install         # install deps
 mise run dev             # Vite :5173 + Hono :3001
 mise run build           # build frontend to dist/
 mise run lint            # ESLint
+mise run test            # Vitest
 mise run start           # build, then serve app with Hono on :3001
 mise run db-up           # docker compose up -d
 mise run db-down         # docker compose down
 mise run db-psql         # docker exec psql in the DB container
-mise run check           # lint, then build
+mise run check           # lint, test, then build
 ```
 
-No test script is currently configured. Before finishing, run:
+Before finishing, run:
 
 ```sh
 mise run check
@@ -88,6 +92,7 @@ mise run db-up
 
 - Keep TypeScript strict-friendly.
 - Fix ESLint errors before finishing; do not lower rules to hide project issues.
+- Add or update Vitest coverage for changed behavior.
 - Use Pinia stores for shared frontend state and API calls.
 - Use relative API paths (`/api/...`) from the frontend; Vite proxies them to `http://localhost:3001`.
 - Keep Hono route SQL parameterized with `postgres` template literals.
