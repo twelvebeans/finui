@@ -1,0 +1,26 @@
+[tools]
+bun = "1.4.0"
+
+[tasks.install]
+run = "bun install"
+
+[tasks.dev]
+run = "bun run dev"
+
+[tasks.build]
+run = "bun run build"
+
+[tasks.start]
+run = "bun run start"
+
+[tasks.db-up]
+run = "docker compose up -d"
+
+[tasks.db-down]
+run = "docker compose down"
+
+[tasks.db-psql]
+run = "docker exec -it finui-db-1 psql -U finui -d finui"
+
+[tasks.check]
+run = "bun run build"

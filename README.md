@@ -35,8 +35,9 @@ finui/
 │   │   ├── 01_schema.sql     # table definition
 │   │   └── 02_seed.sql       # loads CSV from docker/seed/
 │   └── seed/
-│       └── transactions.csv  # finsynth output goes here
+│       └── finsynth_transactions.csv  # finsynth output goes here
 ├── docker-compose.yml
+├── mise.toml
 ├── vite.config.ts
 ├── tsconfig.json
 └── package.json
@@ -44,10 +45,13 @@ finui/
 
 ## Setup
 
-### 1. Install dependencies
+### 1. Install tools and dependencies
+
+This project is managed by [mise](https://mise.jdx.dev/). It installs the pinned Bun version from `mise.toml`.
 
 ```bash
-bun install
+mise install
+mise run install
 ```
 
 ### 2. Configure environment
@@ -63,7 +67,7 @@ DATABASE_URL=postgresql://finui:finui@localhost:5432/finui
 
 ### 3. Add transaction data
 
-Put a finsynth-generated CSV into `docker/seed/transactions.csv`. The file should have this shape:
+Put a finsynth-generated CSV into `docker/seed/finsynth_transactions.csv`. The file should have this shape:
 
 ```
 id,date,from_account_id,to_account_id,amount,category,description,is_recurring
@@ -73,7 +77,7 @@ id,date,from_account_id,to_account_id,amount,category,description,is_recurring
 ### 4. Start Postgres
 
 ```bash
-bun run docker:up
+mise run db-up
 ```
 
 This starts a Postgres 18 container. On first run it creates the `transactions` table and loads the CSV automatically via `docker-entrypoint-initdb.d`.
@@ -81,22 +85,25 @@ This starts a Postgres 18 container. On first run it creates the `transactions` 
 If you need to reset and reload from scratch:
 
 ```bash
-bun run docker:down
+mise run db-down
 docker volume rm finui_postgres_data
-bun run docker:up
+mise run db-up
 ```
 
 ## Dev commands
 
-| Command               | What it does                                                                         |
-| --------------------- | ------------------------------------------------------------------------------------ |
-| `bun run dev`         | Starts Vite (`:5173`) and Hono (`:3001`) in parallel. Vite proxies `/api/*` to Hono. |
-| `bun run build`       | Builds the Vue app into `public/`                                                    |
-| `bun run start`       | Builds then serves everything from Hono on `:3001`                                   |
-| `bun run docker:up`   | Starts Postgres in the background                                                    |
-| `bun run docker:down` | Stops Postgres                                                                       |
+| Command            | What it does                                                                         |
+| ------------------ | ------------------------------------------------------------------------------------ |
+| `mise run install` | Installs Bun dependencies                                                            |
+| `mise run dev`     | Starts Vite (`:5173`) and Hono (`:3001`) in parallel. Vite proxies `/api/*` to Hono. |
+| `mise run build`   | Builds the Vue app into `public/`                                                    |
+| `mise run start`   | Builds then serves everything from Hono on `:3001`                                   |
+| `mise run db-up`   | Starts Postgres with Docker Compose                                                  |
+| `mise run db-down` | Stops Postgres with Docker Compose                                                   |
+| `mise run db-psql` | Opens psql with `docker exec`                                                        |
+| `mise run check`   | Runs the current Definition of Done (`bun run build`)                                |
 
-During development, open `http://localhost:5173`. The Hono server on `:3001` only matters for `bun run start`.
+During development, open `http://localhost:5173`. The Hono server on `:3001` only matters for `mise run start`.
 
 ## API
 

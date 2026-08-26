@@ -3,10 +3,7 @@
     "scripts": {
         "dev": "concurrently \"vite\" \"bun run --hot src/index.ts\"",
         "build": "vite build",
-        "start": "bun run build && bun run src/index.ts",
-        "docker:up": "docker compose up -d",
-        "docker:down": "docker compose down",
-        "docker:psql": "docker exec -it finui-db-1 psql -U finui -d finui"
+        "start": "bun run build && bun run src/index.ts"
     },
     "dependencies": {
         "@solar-icons/vue": "^1.2.0",

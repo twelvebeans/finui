@@ -1,0 +1,97 @@
+# Agent Guide
+
+Context for coding agents working on this Bun/Vue project. Read this before changing code.
+
+## General instructions
+
+- Keep human-facing text brief.
+- Make small, focused changes. Do not rewrite unrelated code.
+- Preserve current formatting: 4-space indentation, double quotes, semicolons.
+- Add comments only when they explain non-obvious behavior.
+- If a git commit fails, stop and report.
+
+## Project setup
+
+- Toolchain/task runner: [mise](https://mise.jdx.dev/) (`mise.toml`)
+- Runtime/package manager: [Bun](https://bun.sh), pinned by mise
+- Backend: Bun + [Hono](https://hono.dev) in `src/index.ts`
+- Frontend: Vue 3 + Vue Router + Pinia in `src/frontend/`
+- Styling: Tailwind CSS v4 + DaisyUI v5 in `src/frontend/main.css`
+- Build tool: Vite (`vite.config.ts`)
+- Database: Postgres 18 via Docker Compose
+- DB client: `postgres` (`postgres.js`)
+- Lockfiles: `bun.lock` and `mise.lock` if present; do not edit by hand
+
+## Important files
+
+- `mise.toml` — pinned tools and project tasks, including Docker commands
+- `package.json` — Bun scripts and dependencies
+- `src/index.ts` — Hono server, API routes, static frontend serving
+- `src/frontend/router.ts` — frontend routes
+- `src/frontend/stores/` — Pinia stores and API fetches
+- `src/frontend/pages/` — route pages
+- `docker-compose.yml` — Postgres service
+- `docker/init/01_schema.sql` — schema
+- `docker/init/02_seed.sql` — seed loader
+- `docker/seed/finsynth_transactions.csv` — transaction seed CSV
+- `.env` — local DB settings; do not commit secrets
+
+## Commands
+
+```sh
+mise install             # install pinned tools
+mise run install         # install deps
+mise run dev             # Vite :5173 + Hono :3001
+mise run build           # build frontend to public/
+mise run start           # build, then serve app with Hono on :3001
+mise run db-up           # docker compose up -d
+mise run db-down         # docker compose down
+mise run db-psql         # docker exec psql in the DB container
+mise run check           # current DoD: build
+```
+
+No test or lint script is currently configured. Before finishing, run at least:
+
+```sh
+mise run check
+```
+
+## Environment
+
+Root `.env` is used by Docker Compose and the Hono server. Expected local shape:
+
+```env
+POSTGRES_USER=finui
+POSTGRES_PASSWORD=finui
+POSTGRES_DB=finui
+DATABASE_URL=postgresql://finui:finui@localhost:5432/finui
+```
+
+## Database notes
+
+- Start DB with `mise run db-up` before calling API routes.
+- Postgres loads files in `docker/init/` only when the data volume is first created.
+- To reload seed data from scratch:
+
+```sh
+mise run db-down
+docker volume rm finui_postgres_data
+mise run db-up
+```
+
+## Code conventions
+
+- Keep TypeScript strict-friendly.
+- Use Pinia stores for shared frontend state and API calls.
+- Use relative API paths (`/api/...`) from the frontend; Vite proxies them to `http://localhost:3001`.
+- Keep Hono route SQL parameterized with `postgres` template literals.
+- Keep user-visible amounts/date formatting in `src/frontend/utils/format.ts` unless a feature needs otherwise.
+- When adding dependencies, use `mise exec -- bun add <pkg>` or `mise exec -- bun add -d <pkg>`; commit the updated `bun.lock`.
+- When changing tool versions in `mise.toml`, run `mise lock` and commit the updated `mise.lock`.
+- Never edit `mise.lock` by hand.
+
+## Definition of done
+
+- Relevant code path was checked manually or with `mise run check`.
+- API changes were verified with the DB running when applicable.
+- New or changed behavior is reflected in README or this guide when setup changes.
